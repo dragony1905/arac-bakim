@@ -150,6 +150,10 @@ class AracBarChart @JvmOverloads constructor(
         val restColor = aracAlpha(accent, 0.35f)
 
         var highlightTop = chartBottom - stubH
+        // Labels that do not fit their slot: show every k-th one, counted back from the last bar.
+        var widest = 0f
+        for (l in labels) widest = maxOf(widest, labelPaint.measureText(l))
+        val labelStep = if (slot <= 0f) 1 else Math.ceil(((widest + context.aracDpf(6f)) / slot).toDouble()).toInt().coerceIn(1, n.coerceAtLeast(1))
         for (i in 0 until n) {
             val cx = barCenter(i, left, slot, right)
             val v = values[i]
@@ -180,7 +184,7 @@ class AracBarChart @JvmOverloads constructor(
             }
 
             val raw = labels.getOrNull(i).orEmpty()
-            if (raw.isNotEmpty()) {
+            if (raw.isNotEmpty() && ((n - 1 - i) % labelStep == 0)) {
                 val on = i == highlight
                 labelPaint.color = if (on) textPrimary else textMuted
                 labelPaint.typeface = if (on) fontSemibold else fontMedium

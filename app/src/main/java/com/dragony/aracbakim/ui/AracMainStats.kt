@@ -83,11 +83,21 @@ internal object AracMainStats {
             t.setPadding(0, a.aracDp(4), a.aracDp(6), 0)
             t.minimumHeight = 0
         }
-        t.findViewById<TextView>(R.id.arac_main_stat_label).text = label
+        t.findViewById<TextView>(R.id.arac_main_stat_label).apply {
+            text = label
+            if (!glass) {
+                maxLines = 2
+                ellipsize = null
+            }
+        }
         t.findViewById<TextView>(R.id.arac_main_stat_value).apply {
             text = value
+            if (!glass) {
+                maxLines = 2
+                ellipsize = null
+            }
             textSize = when {
-                !glass -> 17f
+                !glass -> if (value.length > 7) 14f else 17f
                 value.length > 11 -> 16f
                 value.length > 8 -> 18f
                 else -> 20f
