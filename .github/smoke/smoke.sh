@@ -10,13 +10,18 @@ P=com.dragony.aracbakim
 log() { echo "$*" | tee -a $OUT/steps.txt; }
 shot() { sleep "$2"; adb exec-out screencap -p > $OUT/$1.png; }
 dump() { adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > $OUT/ui.xml; }
-# tap a node: mode id|text|has (text contains) ; optional segment index for segmented controls (3 parts)
+# find a node: mode id|text|has (text contains); seg index for segmented controls (n parts);
+# free=1 -> no "visible band" check (dialogs, bottom buttons)
 find_node() {
-  python3 - "$1" "$2" "${3:--1}" "${4:-3}" <<'PY'
+  python3 - "$1" "$2" "${3:--1}" "${4:-3}" "${5:-0}" <<'PY'
 import re,sys,xml.etree.ElementTree as ET
-mode,val,seg,n=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4])
+mode,val,seg,n,free=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),sys.argv[5]=='1'
 try: root=ET.parse('smoke-out/ui.xml').getroot()
 except Exception: sys.exit(0)
+H=0
+for node in root.iter('node'):
+    m=re.findall(r'\d+',node.get('bounds',''))
+    if len(m)==4: H=max(H,int(m[3]))
 for node in root.iter('node'):
     t=node.get('text','') or node.get('content-desc','')
     ok=(mode=='id' and node.get('resource-id')==val) or (mode=='text' and t.strip()==val) or (mode=='has' and val in t)
@@ -24,12 +29,24 @@ for node in root.iter('node'):
         m=re.findall(r'\d+',node.get('bounds',''))
         if len(m)==4:
             x1,y1,x2,y2=map(int,m)
-            if seg>=0: print(int(x1+(seg+0.5)*(x2-x1)/n),(y1+y2)//2)
-            else: print((x1+x2)//2,(y1+y2)//2)
+            cy=(y1+y2)//2
+            if not free and (cy<70 or cy>H-130): continue
+            if seg>=0: print(int(x1+(seg+0.5)*(x2-x1)/n),cy)
+            else: print((x1+x2)//2,cy)
             break
 PY
 }
-tap() { dump; local b; b=$(find_node "$@"); if [ -n "$b" ]; then adb shell input tap $b; log "tap $1=$2 ${3:-} at $b"; else log "NOT FOUND $1=$2"; fi; }
+tap() {
+  local free=0; case "$2" in *arac_dlg_*|*_save|*_fab|*_ok) free=1;; esac
+  dump; local b; b=$(find_node "$1" "$2" "${3:--1}" "${4:-3}" $free)
+  if [ -z "$b" ] && [ $free = 0 ]; then
+    for d in up up up up down down down down down down down; do
+      if [ $d = up ]; then adb shell input swipe 160 470 160 230 400; else adb shell input swipe 160 230 160 470 400; fi
+      sleep 1; dump; b=$(find_node "$1" "$2" "${3:--1}" "${4:-3}" 0); [ -n "$b" ] && break
+    done
+  fi
+  if [ -n "$b" ]; then adb shell input tap $b; log "tap $1=$2 ${3:-} at $b"; else log "NOT FOUND $1=$2"; fi
+}
 tap_id() { tap id "$P:id/$1" "${2:--1}" "${3:-3}"; }
 text_of() { dump; python3 - "$P:id/$1" <<'PY'
 import sys,xml.etree.ElementTree as ET
@@ -40,7 +57,7 @@ PY
 }
 hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; log "keyboard hidden"; fi; }
 # select all + type (replaces what is in the box)
-type_in() { tap_id "$1"; sleep 1; adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 12); do adb shell input keyevent KEYCODE_DEL; done; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; hide_kb; }
+type_in() { tap_id "$1"; sleep 1; adb shell input keycombination 113 29 >/dev/null 2>&1; sleep 0.3; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; hide_kb; }
 swipe_up() { adb shell input swipe 160 560 160 140 300; sleep 1; }
 swipe_down() { adb shell input swipe 160 160 160 580 300; sleep 1; }
 top() { swipe_down; swipe_down; swipe_down; }
