@@ -40,7 +40,7 @@ PY
 }
 hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; log "keyboard hidden"; fi; }
 # select all + type (replaces what is in the box)
-type_in() { tap_id "$1"; sleep 1; adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 12); do adb shell input keyevent KEYCODE_DEL; done; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; }
+type_in() { tap_id "$1"; sleep 1; adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 12); do adb shell input keyevent KEYCODE_DEL; done; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; hide_kb; }
 swipe_up() { adb shell input swipe 160 560 160 140 300; sleep 1; }
 swipe_down() { adb shell input swipe 160 160 160 580 300; sleep 1; }
 top() { swipe_down; swipe_down; swipe_down; }
@@ -59,11 +59,11 @@ for mode in no yes; do
   type_in arac_veh_name "Aile"
   type_in arac_veh_plate "34abc123"
   type_in arac_veh_model "Corolla"
+  swipe_up
   type_in arac_veh_year "2019"
   type_in arac_veh_km "124580"
-  hide_kb
   shot vehicle-typed-$mode 1
-  swipe_up; shot vehicle-reminders-$mode 1
+  swipe_up; swipe_up; shot vehicle-reminders-$mode 1
   tap_id arac_veh_sw_traffic; sleep 2
   shot date-dialog-$mode 1
   type_in arac_dlg_day "15"; type_in arac_dlg_month "03"; type_in arac_dlg_year "2027"
@@ -97,12 +97,15 @@ for mode in no yes; do
   # --- service record ---
   tap_id arac_main_quick_service; sleep 3
   tap has "$(L 'Oil change' 'Yağ değişimi')"
+  swipe_up; swipe_up
   type_in arac_rec_cost "2500"
+  log "update item switch: $(dump; grep -c arac_rec_update_item smoke-out/ui.xml)"
   hide_kb; shot service-$mode 1
   tap_id arac_rec_save; sleep 3
   # --- expense ---
   tap_id arac_main_quick_expense; sleep 3
   tap has "$(L 'Car wash' 'Yıkama')"
+  swipe_up; swipe_up
   type_in arac_rec_cost "150"
   type_in arac_rec_note "Kopuklu"
   hide_kb; shot expense-$mode 1
@@ -112,16 +115,21 @@ for mode in no yes; do
   swipe_up; swipe_up
   tap_id arac_main_add_item; sleep 2
   shot choice-$mode 1
-  tap has "$(L 'Tire change' 'Lastik değişimi')"; sleep 3
-  type_in arac_item_title "Kis lastigi"
+  tap has "$(L 'Periodic service' 'Periyodik bakım')"; sleep 3
+  shot item-new-top-$mode 1
+  swipe_up
+  type_in arac_item_title "Buyuk bakim"
+  swipe_up
   type_in arac_item_due_km "140000"
-  hide_kb; shot item-new-$mode 1
+  shot item-new-$mode 1
+  swipe_up; swipe_up; shot item-new2-$mode 1
   tap_id arac_item_save; sleep 3
   top; shot reminders-$mode 2; swipe_up; shot reminders2-$mode 2
   # --- open a reminder and mark done ---
   tap_id arac_main_item_title; sleep 3
   shot item-existing-$mode 1
   tap_id arac_item_mark_done; sleep 2
+  shot done-sheet-empty-$mode 1
   type_in arac_item_done_cost "3000"
   hide_kb; shot done-sheet-$mode 1
   tap_id arac_item_done_save; sleep 2

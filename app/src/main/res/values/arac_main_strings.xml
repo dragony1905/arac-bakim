@@ -38,7 +38,7 @@
     <string name="arac_main_quick_km">Km</string>
 
     <!-- Tabs -->
-    <string name="arac_main_tab_reminders">Reminders</string>
+    <string name="arac_main_tab_reminders">Upcoming</string>
     <string name="arac_main_tab_history">History</string>
     <string name="arac_main_tab_stats">Statistics</string>
 

@@ -34,7 +34,7 @@
     <string name="arac_main_quick_km">Km</string>
 
     <!-- Sekmeler -->
-    <string name="arac_main_tab_reminders">Hatırlatıcılar</string>
+    <string name="arac_main_tab_reminders">Yaklaşan</string>
     <string name="arac_main_tab_history">Geçmiş</string>
     <string name="arac_main_tab_stats">İstatistik</string>
 

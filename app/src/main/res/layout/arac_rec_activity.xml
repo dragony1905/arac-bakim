@@ -127,10 +127,16 @@
                         android:includeFontPadding="false"
                         android:text="@string/arac_rec_date"
                         android:textColor="?attr/arac_textPrimary"
+                        android:maxLines="1"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="12sp"
+                        android:autoSizeMaxTextSize="16sp"
                         android:textSize="16sp" />
 
                     <TextView
                         android:id="@+id/arac_rec_date_value"
+                        android:maxLines="1"
+                        android:ellipsize="end"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:fontFamily="@font/inter_medium"
@@ -196,6 +202,10 @@
                             android:includeFontPadding="false"
                             android:text="@string/arac_rec_km"
                             android:textColor="?attr/arac_textPrimary"
+                            android:maxLines="1"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMinTextSize="11sp"
+                            android:autoSizeMaxTextSize="16sp"
                             android:textSize="16sp" />
 
                         <TextView
