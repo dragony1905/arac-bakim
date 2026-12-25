@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hatırlatıcı düzenleme (ItemEditActivity) -->
+<resources>
+    <string name="arac_item_new_title">Yeni hatırlatıcı</string>
+    <string name="arac_item_edit_title">Hatırlatıcı</string>
+
+    <string name="arac_item_section_type">Tür</string>
+    <string name="arac_item_section_name">Ad</string>
+    <string name="arac_item_name_required">Bu hatırlatıcıya bir ad verin.</string>
+
+    <string name="arac_item_section_date">Tarih</string>
+    <string name="arac_item_next_date">Sonraki tarih</string>
+    <string name="arac_item_next_date_dialog">Sonraki tarih</string>
+    <string name="arac_item_from_last">Son yapılandan: %1$s</string>
+    <string name="arac_item_repeat">Tekrar</string>
+    <string name="arac_item_rep_6m">6 ay</string>
+    <string name="arac_item_rep_1y">1 yıl</string>
+    <string name="arac_item_rep_2y">2 yıl</string>
+    <plurals name="arac_item_months_short">
+        <item quantity="one">%1$d ay</item>
+        <item quantity="other">%1$d ay</item>
+    </plurals>
+    <plurals name="arac_item_years_short">
+        <item quantity="one">%1$d yıl</item>
+        <item quantity="other">%1$d yıl</item>
+    </plurals>
+    <string name="arac_item_months_dialog">Kaç ayda bir tekrarlansın?</string>
+    <string name="arac_item_months_message">1 ile 120 ay arası</string>
+    <string name="arac_item_months_suffix">ay</string>
+    <string name="arac_item_fixed">Sabit takvim</string>
+    <string name="arac_item_fixed_on">Sabit tarih (sigorta/vergi gibi): sonraki tarih vade gününden sayılır</string>
+    <string name="arac_item_fixed_off">Tarih son yapılan günden sayılır</string>
+
+    <string name="arac_item_section_km">Kilometre</string>
+    <string name="arac_item_next_km">Sonraki km</string>
+    <string name="arac_item_every">Her</string>
+    <string name="arac_item_now_km">Şu an: %1$s</string>
+    <string name="arac_item_km_left">%1$s kaldı</string>
+    <string name="arac_item_km_over">%1$s geçti</string>
+    <string name="arac_item_km_unknown">Aracın km\'si henüz girilmedi</string>
+    <string name="arac_item_no_km">Boş = km\'ye göre değil</string>
+    <string name="arac_item_fill_km">Şimdiki km + aralık → %1$s</string>
+    <string name="arac_item_km_dialog">Kaç km\'de bir?</string>
+
+    <string name="arac_item_section_last">Son yapılma</string>
+    <string name="arac_item_last_date">Tarih</string>
+    <string name="arac_item_last_km">Km</string>
+    <string name="arac_item_last_date_dialog">En son ne zaman yapıldı?</string>
+    <string name="arac_item_yesterday">Dün</string>
+    <string name="arac_item_week_ago">1 hafta önce</string>
+    <string name="arac_item_month_ago">1 ay önce</string>
+    <string name="arac_item_year_ago">1 yıl önce</string>
+
+    <string name="arac_item_error_due">Bir sonraki tarih ya da km girin; ya da tekrar aralığıyla birlikte son yapılma bilgisini girin.</string>
+
+    <string name="arac_item_section_remind">Hatırlatma</string>
+    <string name="arac_item_remind_days">Tarihten önce</string>
+    <string name="arac_item_remind_km">Km kala</string>
+    <string name="arac_item_rd_0">Gününde</string>
+    <string name="arac_item_rd_1">1 gün</string>
+    <string name="arac_item_rd_3">3 gün</string>
+    <string name="arac_item_rd_7">1 hafta</string>
+    <string name="arac_item_rd_14">2 hafta</string>
+    <string name="arac_item_rd_30">1 ay</string>
+    <plurals name="arac_item_rd_n">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+
+    <string name="arac_item_mark_done">Yapıldı olarak işaretle</string>
+    <string name="arac_item_last_line">Son: %1$s</string>
+    <string name="arac_item_est">Tahmini: %1$s</string>
+    <string name="arac_item_history">Geçmiş</string>
+
+    <string name="arac_item_done_date">Tarih</string>
+    <string name="arac_item_done_date_dialog">Ne zaman yapıldı?</string>
+    <string name="arac_item_done_km">Kilometre</string>
+    <string name="arac_item_done_cost">Tutar</string>
+    <string name="arac_item_done_toast">Kaydedildi. Sonraki: %1$s</string>
+    <string name="arac_item_done_toast_once">Yapıldı olarak kaydedildi</string>
+
+    <string name="arac_item_delete">Hatırlatıcıyı sil</string>
+    <string name="arac_item_delete_title">Bu hatırlatıcı silinsin mi?</string>
+    <string name="arac_item_delete_message">Geçmiş kayıtları aracın geçmişinde kalır.</string>
+</resources>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared words (used on several screens) -->
+    <string name="arac_back">Back</string>
+    <string name="arac_selected">%1$s, selected</string>
+    <string name="arac_settings">Settings</string>
+    <string name="arac_add">Add</string>
+    <string name="arac_on">On</string>
+    <string name="arac_off">Off</string>
+    <string name="arac_save">Save</string>
+    <string name="arac_saved">Saved</string>
+    <string name="arac_cancel">Cancel</string>
+    <string name="arac_delete">Delete</string>
+    <string name="arac_deleted">Deleted</string>
+    <string name="arac_edit">Edit</string>
+    <string name="arac_done">Done</string>
+    <string name="arac_ok">OK</string>
+    <string name="arac_none">None</string>
+    <string name="arac_other_value">Other…</string>
+    <string name="arac_optional">Optional</string>
+    <string name="arac_note_hint">Note (optional)</string>
+    <string name="arac_section_note">Note</string>
+    <string name="arac_change">Change</string>
+
+    <!-- Numbers and units -->
+    <string name="arac_km_value">%1$s km</string>
+    <string name="arac_liters_value">%1$s L</string>
+    <string name="arac_per100_value">%1$s L/100 km</string>
+    <string name="arac_km_unit">km</string>
+    <string name="arac_km_left">km left</string>
+    <string name="arac_km_over">km over</string>
+    <string name="arac_at_km">at %1$s km</string>
+    <string name="arac_every_km">every %1$s km</string>
+    <plurals name="arac_every_months">
+        <item quantity="one">every month</item>
+        <item quantity="other">every %1$d months</item>
+    </plurals>
+    <plurals name="arac_every_years">
+        <item quantity="one">every year</item>
+        <item quantity="other">every %1$d years</item>
+    </plurals>
+
+    <!-- Days -->
+    <string name="arac_today">Today</string>
+    <string name="arac_tomorrow">Tomorrow</string>
+    <plurals name="arac_in_days">
+        <item quantity="one">In %1$d day</item>
+        <item quantity="other">In %1$d days</item>
+    </plurals>
+    <plurals name="arac_days_late">
+        <item quantity="one">%1$d day late</item>
+        <item quantity="other">%1$d days late</item>
+    </plurals>
+    <plurals name="arac_days_unit">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+    <plurals name="arac_days_late_unit">
+        <item quantity="one">day late</item>
+        <item quantity="other">days late</item>
+    </plurals>
+    <string name="arac_status_done">done</string>
+    <string name="arac_done_on">Done on %1$s</string>
+    <string name="arac_no_due">No due date or km</string>
+
+    <!-- Reminder types -->
+    <string name="arac_type_oil">Oil change</string>
+    <string name="arac_type_service">Periodic service</string>
+    <string name="arac_type_inspection">Vehicle inspection</string>
+    <string name="arac_type_traffic">Compulsory insurance</string>
+    <string name="arac_type_kasko">Comprehensive insurance</string>
+    <string name="arac_type_mtv">Vehicle tax</string>
+    <string name="arac_type_tires">Tire change</string>
+    <string name="arac_type_brakes">Brake pads</string>
+    <string name="arac_type_belt">Timing belt</string>
+    <string name="arac_type_filters">Filters</string>
+    <string name="arac_type_battery">Battery</string>
+    <string name="arac_type_custom">Other</string>
+
+    <!-- Fuel -->
+    <string name="arac_fuel_gasoline">Gasoline</string>
+    <string name="arac_fuel_diesel">Diesel</string>
+    <string name="arac_fuel_lpg">LPG</string>
+    <string name="arac_fuel_hybrid">Hybrid</string>
+    <string name="arac_fuel_electric">Electric</string>
+
+    <!-- Vehicle types -->
+    <string name="arac_vtype_car">Car</string>
+    <string name="arac_vtype_suv">SUV</string>
+    <string name="arac_vtype_moto">Motorcycle</string>
+    <string name="arac_vtype_van">Van</string>
+    <string name="arac_vtype_truck">Truck</string>
+    <string name="arac_vtype_other">Other</string>
+
+    <!-- Record kinds and expense categories -->
+    <string name="arac_kind_service">Service</string>
+    <string name="arac_kind_fuel">Fuel</string>
+    <string name="arac_kind_expense">Expense</string>
+    <string name="arac_exp_repair">Repair</string>
+    <string name="arac_exp_parts">Parts</string>
+    <string name="arac_exp_wash">Car wash</string>
+    <string name="arac_exp_parking">Parking</string>
+    <string name="arac_exp_toll">Tolls</string>
+    <string name="arac_exp_fine">Traffic fine</string>
+    <string name="arac_exp_tax">Tax and fees</string>
+    <string name="arac_exp_insurance">Insurance</string>
+    <string name="arac_exp_other">Other</string>
+
+    <!-- Notifications -->
+    <string name="arac_channel">Reminders</string>
+    <string name="arac_channel_desc">Before service, inspection, insurance and tax days</string>
+</resources>

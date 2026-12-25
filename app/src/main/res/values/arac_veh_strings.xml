@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vehicle add / edit screen (VehicleEditActivity) -->
+<resources>
+    <string name="arac_veh_title_new">New vehicle</string>
+    <string name="arac_veh_title_edit">Edit vehicle</string>
+
+    <!-- Basics -->
+    <string name="arac_veh_section_basics">Vehicle</string>
+    <string name="arac_veh_name">Name</string>
+    <string name="arac_veh_name_hint">e.g. Family car</string>
+    <string name="arac_veh_name_error">Give the vehicle a name</string>
+    <string name="arac_veh_plate">Plate</string>
+    <string name="arac_veh_plate_hint">e.g. 34 ABC 123</string>
+    <string name="arac_veh_model">Make and model</string>
+    <string name="arac_veh_model_hint">e.g. Toyota Corolla</string>
+    <string name="arac_veh_year">Model year</string>
+    <string name="arac_veh_year_hint">e.g. 2019</string>
+    <string name="arac_veh_year_error">Enter a year between %1$d and %2$d</string>
+    <string name="arac_veh_type">Type</string>
+    <string name="arac_veh_fuel">Fuel</string>
+    <string name="arac_veh_color">Color</string>
+    <string name="arac_veh_color_n">Color %1$d</string>
+
+    <!-- Odometer -->
+    <string name="arac_veh_section_km">Odometer</string>
+    <string name="arac_veh_km_hint">0</string>
+    <string name="arac_veh_km_help">Type the km shown on the dashboard right now.</string>
+    <string name="arac_veh_km_error">Enter the km as a whole number</string>
+    <string name="arac_veh_km_needed_oil">Enter the km for the oil change reminder</string>
+
+    <!-- Ready-made reminders (new vehicle) -->
+    <string name="arac_veh_section_reminders">Reminders</string>
+    <string name="arac_veh_reminders_footer">You can change these and add more reminders later.</string>
+    <string name="arac_veh_rem_pick_date">Turns on when you pick the end date</string>
+    <string name="arac_veh_end_date">End date</string>
+    <string name="arac_veh_inspection_title">Inspection end date</string>
+    <string name="arac_veh_traffic_title">Compulsory insurance end date</string>
+    <string name="arac_veh_kasko_title">Comprehensive insurance end date</string>
+    <string name="arac_veh_mtv_sub">Automatic: end of January and July</string>
+    <string name="arac_veh_mtv_next">Next payment</string>
+    <string name="arac_veh_oil_last">Last oil change</string>
+    <string name="arac_veh_oil_last_title">Km at last oil change</string>
+    <string name="arac_veh_oil_last_msg">The odometer reading when the oil was last changed. Leave it empty to count from today\'s km.</string>
+    <string name="arac_veh_oil_not_set">Not entered</string>
+    <string name="arac_veh_oil_next">Next change at %1$s</string>
+    <string name="arac_veh_oil_next_unknown">Enter the odometer to work out the next change</string>
+
+    <!-- Danger zone (existing vehicle) -->
+    <string name="arac_veh_section_danger">Danger zone</string>
+    <string name="arac_veh_delete">Delete vehicle</string>
+    <string name="arac_veh_delete_sub">Its reminders and records are deleted too</string>
+    <string name="arac_veh_delete_title">Delete %1$s?</string>
+    <string name="arac_veh_delete_message">All reminders, service, fuel and expense records of this vehicle will be deleted too. This can\'t be undone.</string>
+</resources>

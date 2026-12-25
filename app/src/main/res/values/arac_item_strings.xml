@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reminder editor (ItemEditActivity) -->
+<resources>
+    <string name="arac_item_new_title">New reminder</string>
+    <string name="arac_item_edit_title">Reminder</string>
+
+    <string name="arac_item_section_type">Type</string>
+    <string name="arac_item_section_name">Name</string>
+    <string name="arac_item_name_required">Give this reminder a name.</string>
+
+    <string name="arac_item_section_date">Date</string>
+    <string name="arac_item_next_date">Next date</string>
+    <string name="arac_item_next_date_dialog">Next date</string>
+    <string name="arac_item_from_last">From the last time: %1$s</string>
+    <string name="arac_item_repeat">Repeat</string>
+    <string name="arac_item_rep_6m">6 months</string>
+    <string name="arac_item_rep_1y">1 year</string>
+    <string name="arac_item_rep_2y">2 years</string>
+    <plurals name="arac_item_months_short">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="arac_item_years_short">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+    <string name="arac_item_months_dialog">Repeat every how many months?</string>
+    <string name="arac_item_months_message">1 to 120 months</string>
+    <string name="arac_item_months_suffix">months</string>
+    <string name="arac_item_fixed">Fixed calendar</string>
+    <string name="arac_item_fixed_on">Fixed date (like insurance or tax): the next date counts from the due day</string>
+    <string name="arac_item_fixed_off">The date counts from the day it was last done</string>
+
+    <string name="arac_item_section_km">Odometer</string>
+    <string name="arac_item_next_km">Next km</string>
+    <string name="arac_item_every">Every</string>
+    <string name="arac_item_now_km">Now: %1$s</string>
+    <string name="arac_item_km_left">%1$s left</string>
+    <string name="arac_item_km_over">%1$s over</string>
+    <string name="arac_item_km_unknown">The vehicle\'s km isn\'t entered yet</string>
+    <string name="arac_item_no_km">Empty = not due by km</string>
+    <string name="arac_item_fill_km">Current km + interval → %1$s</string>
+    <string name="arac_item_km_dialog">Every how many km?</string>
+
+    <string name="arac_item_section_last">Last done</string>
+    <string name="arac_item_last_date">Date</string>
+    <string name="arac_item_last_km">Km</string>
+    <string name="arac_item_last_date_dialog">When was it last done?</string>
+    <string name="arac_item_yesterday">Yesterday</string>
+    <string name="arac_item_week_ago">1 week ago</string>
+    <string name="arac_item_month_ago">1 month ago</string>
+    <string name="arac_item_year_ago">1 year ago</string>
+
+    <string name="arac_item_error_due">Set a next date or km, or a repeat with when it was last done.</string>
+
+    <string name="arac_item_section_remind">Remind me</string>
+    <string name="arac_item_remind_days">Before the date</string>
+    <string name="arac_item_remind_km">Km before</string>
+    <string name="arac_item_rd_0">On the day</string>
+    <string name="arac_item_rd_1">1 day</string>
+    <string name="arac_item_rd_3">3 days</string>
+    <string name="arac_item_rd_7">1 week</string>
+    <string name="arac_item_rd_14">2 weeks</string>
+    <string name="arac_item_rd_30">1 month</string>
+    <plurals name="arac_item_rd_n">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+
+    <string name="arac_item_mark_done">Mark as done</string>
+    <string name="arac_item_last_line">Last: %1$s</string>
+    <string name="arac_item_est">Estimated: %1$s</string>
+    <string name="arac_item_history">History</string>
+
+    <string name="arac_item_done_date">Date</string>
+    <string name="arac_item_done_date_dialog">When was it done?</string>
+    <string name="arac_item_done_km">Odometer</string>
+    <string name="arac_item_done_cost">Cost</string>
+    <string name="arac_item_done_toast">Saved. Next: %1$s</string>
+    <string name="arac_item_done_toast_once">Saved as done</string>
+
+    <string name="arac_item_delete">Delete reminder</string>
+    <string name="arac_item_delete_title">Delete this reminder?</string>
+    <string name="arac_item_delete_message">Its past records stay in the vehicle\'s history.</string>
+</resources>

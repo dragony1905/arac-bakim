@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity). arac_set_lang_tr / arac_set_lang_en çevrilmez, yalnızca values/ içinde. -->
+<resources>
+    <string name="arac_set_title">Ayarlar</string>
+
+    <string name="arac_set_section_appearance">Görünüm</string>
+    <string name="arac_set_theme_system">Sistem</string>
+    <string name="arac_set_theme_light">Açık</string>
+    <string name="arac_set_theme_dark">Koyu</string>
+    <string name="arac_set_theme_black">Düz siyah</string>
+    <string name="arac_set_theme_white">Düz beyaz</string>
+    <string name="arac_set_accent">Renk</string>
+    <string name="arac_set_accent_ocean">Okyanus</string>
+    <string name="arac_set_accent_teal">Turkuaz</string>
+    <string name="arac_set_accent_lavender">Lavanta</string>
+    <string name="arac_set_accent_rose">Gül</string>
+    <string name="arac_set_accent_sunset">Gün batımı</string>
+
+    <string name="arac_set_section_reminders">Hatırlatmalar</string>
+    <string name="arac_set_remind_time">Hatırlatma saati</string>
+    <string name="arac_set_remind_time_sub">Bakım, muayene ve sigorta hatırlatmaları bu saatte gelir</string>
+    <string name="arac_set_km_nudge">Km güncelleme hatırlatması</string>
+    <string name="arac_set_km_nudge_sub">14 gün km girilmezse hatırlatır</string>
+    <string name="arac_set_test">Deneme bildirimi gönder</string>
+    <string name="arac_set_test_sub">En yakın hatırlatmanın bildirimini önceden gör</string>
+    <string name="arac_set_test_none">Önce bir hatırlatıcı ekleyin</string>
+    <string name="arac_set_test_sent">Gönderildi</string>
+    <string name="arac_set_time_title">Hatırlatma saati</string>
+    <string name="arac_set_time_message">Bir saat seç ya da kendin yaz.</string>
+    <string name="arac_set_time_hour">Saat</string>
+    <string name="arac_set_time_minute">Dakika</string>
+    <string name="arac_set_time_hour_hint">00</string>
+    <string name="arac_set_time_minute_hint">00</string>
+    <string name="arac_set_time_invalid">00:00 ile 23:59 arasında geçerli bir saat gir</string>
+    <string name="arac_set_save">Kaydet</string>
+
+    <string name="arac_set_section_notifications">Bildirimler</string>
+    <string name="arac_set_notifications">Bildirim ayarları</string>
+    <string name="arac_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="arac_set_section_units">Birimler</string>
+    <string name="arac_set_currency_try">₺ TL</string>
+    <string name="arac_set_currency_usd">$ USD</string>
+    <string name="arac_set_currency_eur">€ EUR</string>
+    <string name="arac_set_currency_gbp">£ GBP</string>
+    <string name="arac_set_currency_note">Masraflar ve yakıt fiyatları bu para birimiyle gösterilir. Tutarlar çevrilmez.</string>
+
+    <string name="arac_set_section_language">Dil</string>
+    <string name="arac_set_lang_system">Sistem</string>
+
+    <string name="arac_set_section_data">Veriler</string>
+    <string name="arac_set_backup">Yedekle</string>
+    <string name="arac_set_backup_sub">Araçları, hatırlatmaları ve kayıtları bir dosyaya kaydet</string>
+    <string name="arac_set_backup_done">Yedek kaydedildi</string>
+    <string name="arac_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="arac_set_restore">Yedekten geri yükle</string>
+    <string name="arac_set_restore_sub">Yedek dosyasındaki araçları ekle</string>
+    <plurals name="arac_set_restore_done">
+        <item quantity="one">%1$d araç eklendi</item>
+        <item quantity="other">%1$d araç eklendi</item>
+    </plurals>
+    <string name="arac_set_restore_none">Yeni araç yok: hepsi zaten burada</string>
+    <string name="arac_set_restore_invalid">Bu geçerli bir Araç Bakım yedeği değil</string>
+    <string name="arac_set_restore_failed">Dosya okunamadı</string>
+    <string name="arac_set_csv">CSV olarak dışa aktar</string>
+    <string name="arac_set_csv_sub">Bakım, yakıt ve masraf kayıtları (Excel veya Sheets için)</string>
+    <string name="arac_set_csv_done">CSV dosyası kaydedildi</string>
+    <string name="arac_set_csv_failed">CSV dosyası kaydedilemedi</string>
+    <string name="arac_set_reset">Her şeyi sil</string>
+    <string name="arac_set_reset_sub">Araçlar, hatırlatmalar ve kayıtlar</string>
+    <string name="arac_set_reset_title">Her şey silinsin mi?</string>
+    <string name="arac_set_reset_message">Tüm araçlar, hatırlatmalar ve kayıtlar silinecek. Bu işlem geri alınamaz.</string>
+    <string name="arac_set_cancel">Vazgeç</string>
+    <string name="arac_set_delete">Sil</string>
+    <string name="arac_set_reset_done">Her şey silindi</string>
+    <string name="arac_set_data_local">Tüm veriler sadece bu telefonda kalır. İnternet izni yok.</string>
+
+    <string name="arac_set_section_about">Hakkında</string>
+    <string name="arac_set_version">Sürüm</string>
+    <string name="arac_set_source">GitHub\'da kaynak kod</string>
+    <string name="arac_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="arac_set_open_failed">Bu ekran açılamadı</string>
+</resources>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ids of buttons built from code (tests tap them) -->
+    <item name="arac_main_add_item" type="id" />
+    <item name="arac_main_add_record" type="id" />
+
+    <!-- Main screen -->
+    <string name="arac_main_title">My vehicles</string>
+    <string name="arac_main_fab">Add</string>
+    <string name="arac_main_notif_banner">Notifications are off, so reminders can\'t reach you.</string>
+    <string name="arac_main_notif_banner_action">Turn on</string>
+
+    <string name="arac_main_welcome_title">Add your vehicle</string>
+    <string name="arac_main_welcome_text">Get reminded before the oil change, inspection, insurance and vehicle tax are due, and keep fuel and costs in one place.</string>
+    <string name="arac_main_add_vehicle">Add vehicle</string>
+    <string name="arac_main_edit_vehicle">Edit vehicle</string>
+
+    <!-- Odometer -->
+    <string name="arac_main_odometer">Odometer</string>
+    <string name="arac_main_km_enter">Enter km</string>
+    <string name="arac_main_km_tap">Tap to enter the current km</string>
+    <string name="arac_main_updated_today">Updated: today</string>
+    <string name="arac_main_updated_yesterday">Updated: yesterday</string>
+    <plurals name="arac_main_updated_days">
+        <item quantity="one">Updated: %1$d day ago</item>
+        <item quantity="other">Updated: %1$d days ago</item>
+    </plurals>
+    <string name="arac_main_km_nudge">Don\'t forget to update the km</string>
+    <string name="arac_main_km_title">Current km</string>
+    <string name="arac_main_km_message">Type the number on the odometer or add a trip.</string>
+    <string name="arac_main_km_desc">Odometer %1$s, %2$s. Tap to update.</string>
+    <string name="arac_main_ring_desc">Next: %1$s, %2$s</string>
+
+    <!-- Quick actions -->
+    <string name="arac_main_quick_fuel">Fuel</string>
+    <string name="arac_main_quick_service">Service</string>
+    <string name="arac_main_quick_expense">Expense</string>
+    <string name="arac_main_quick_km">Km</string>
+
+    <!-- Tabs -->
+    <string name="arac_main_tab_reminders">Reminders</string>
+    <string name="arac_main_tab_history">History</string>
+    <string name="arac_main_tab_stats">Statistics</string>
+
+    <!-- Reminders tab -->
+    <string name="arac_main_sec_overdue">Overdue</string>
+    <string name="arac_main_sec_soon">Coming up</string>
+    <string name="arac_main_sec_planned">Planned</string>
+    <string name="arac_main_sec_done">Completed</string>
+    <string name="arac_main_add_item">Add reminder</string>
+    <string name="arac_main_add_item_title">What should we remind you of?</string>
+    <string name="arac_main_rem_empty_title">No reminders yet</string>
+    <string name="arac_main_rem_empty_text">Add the oil change, inspection, insurance or vehicle tax and get a reminder in time.</string>
+    <string name="arac_main_once">One time</string>
+    <string name="arac_main_est">≈ %1$s</string>
+
+    <!-- History tab -->
+    <string name="arac_main_filter_all">All</string>
+    <string name="arac_main_filter_service">Service</string>
+    <string name="arac_main_filter_fuel">Fuel</string>
+    <string name="arac_main_filter_expense">Expense</string>
+    <string name="arac_main_add_record">Add record</string>
+    <string name="arac_main_hist_empty_title">No records yet</string>
+    <string name="arac_main_hist_empty_text">Save fill-ups, services and other costs to see where the money goes.</string>
+    <string name="arac_main_hist_filter_empty">No records of this kind</string>
+
+    <!-- Statistics tab -->
+    <string name="arac_main_stat_empty_title">Nothing to count yet</string>
+    <string name="arac_main_stat_empty_text">Statistics appear once you save fill-ups and costs.</string>
+    <string name="arac_main_stat_month">This month</string>
+    <string name="arac_main_stat_year">This year</string>
+    <string name="arac_main_stat_consumption">Average consumption</string>
+    <string name="arac_main_stat_last">Last: %1$s</string>
+    <string name="arac_main_stat_need_fills">Needs 2 full-tank fill-ups</string>
+    <string name="arac_main_stat_per_km">Per km</string>
+    <string name="arac_main_stat_per_km_sub">All costs</string>
+    <string name="arac_main_stat_need_km">Needs records with km</string>
+    <string name="arac_main_stat_12m">Last 12 months</string>
+    <string name="arac_main_stat_breakdown">Where the money went</string>
+    <string name="arac_main_stat_liters">Total</string>
+    <string name="arac_main_stat_fills">Fill-ups</string>
+    <string name="arac_main_stat_price">Average price</string>
+    <string name="arac_main_stat_price_sub">per litre</string>
+    <string name="arac_main_per_liter">%1$s/L</string>
+    <string name="arac_main_percent">%1$d%%</string>
+    <plurals name="arac_main_records">
+        <item quantity="one">%1$d record</item>
+        <item quantity="other">%1$d records</item>
+    </plurals>
+    <plurals name="arac_main_fills">
+        <item quantity="one">fill-up</item>
+        <item quantity="other">fill-ups</item>
+    </plurals>
+
+    <!-- Add menu (the + button) -->
+    <string name="arac_main_menu_title">Add</string>
+    <string name="arac_main_menu_fuel">Fuel record</string>
+    <string name="arac_main_menu_fuel_sub">Litres, price and km</string>
+    <string name="arac_main_menu_service">Service record</string>
+    <string name="arac_main_menu_service_sub">A job done: oil, filters, tires…</string>
+    <string name="arac_main_menu_expense">Expense</string>
+    <string name="arac_main_menu_expense_sub">Repair, parking, tolls, fines…</string>
+    <string name="arac_main_menu_item">Reminder</string>
+    <string name="arac_main_menu_item_sub">Inspection, insurance, tax, oil…</string>
+    <string name="arac_main_menu_km">Update km</string>
+    <string name="arac_main_menu_vehicle">New vehicle</string>
+    <string name="arac_main_menu_vehicle_sub">Add another car or motorcycle</string>
+
+    <!-- Notifications -->
+    <string name="arac_main_notif_overdue">Overdue</string>
+    <string name="arac_main_notif_km_left">%1$s km left (at %2$s km)</string>
+    <string name="arac_main_notif_km_over">Overdue · %1$s km over</string>
+    <string name="arac_main_notif_nudge_title">Update the odometer</string>
+    <string name="arac_main_notif_nudge_text">%1$s: the km was last entered %2$d days ago. Update it so km reminders stay on time.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spreadsheet / CSV table. Thin line icon; tint it from code or layout. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6.5,4H17.5A2.5,2.5 0,0 1,20 6.5V17.5A2.5,2.5 0,0 1,17.5 20H6.5A2.5,2.5 0,0 1,4 17.5V6.5A2.5,2.5 0,0 1,6.5 4Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,9.5H20M4,14.8H20M9.5,9.5V20"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Words used by AracDialogs (number, date and choice sheets). -->
+<resources>
+    <string name="arac_dlg_today">Today</string>
+    <string name="arac_dlg_plus_1m">+1 month</string>
+    <string name="arac_dlg_plus_6m">+6 months</string>
+    <string name="arac_dlg_plus_1y">+1 year</string>
+    <string name="arac_dlg_plus_2y">+2 years</string>
+    <string name="arac_dlg_no_date">No date</string>
+    <string name="arac_dlg_invalid_date">Invalid date</string>
+    <string name="arac_dlg_type_date">Type a date or pick one below</string>
+    <string name="arac_dlg_day">Day</string>
+    <string name="arac_dlg_month">Month</string>
+    <string name="arac_dlg_year">Year</string>
+    <string name="arac_dlg_day_hint">DD</string>
+    <string name="arac_dlg_month_hint">MM</string>
+    <string name="arac_dlg_year_hint">YYYY</string>
+    <string name="arac_dlg_value">Value</string>
+    <string name="arac_dlg_number_hint" translatable="false">0</string>
+    <string name="arac_dlg_enter_number">Enter a number</string>
+    <string name="arac_dlg_chart_empty">No data yet</string>
+</resources>

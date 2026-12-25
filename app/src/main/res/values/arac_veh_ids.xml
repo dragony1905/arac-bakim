@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ids that VehicleEditActivity gives to views it inflates more than once (the reminder switches). -->
+<resources>
+    <item name="arac_veh_sw_inspection" type="id" />
+    <item name="arac_veh_sw_traffic" type="id" />
+    <item name="arac_veh_sw_kasko" type="id" />
+    <item name="arac_veh_sw_mtv" type="id" />
+    <item name="arac_veh_sw_oil" type="id" />
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AracDialogs.confirm: centered glass card. Backgrounds, icon and texts are set from AracDialogs. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="28dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="28dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:id="@+id/arac_dlg_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="18dp">
+
+        <FrameLayout
+            android:id="@+id/arac_dlg_icon_tile"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:importantForAccessibility="no">
+
+            <ImageView
+                android:id="@+id/arac_dlg_icon"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/arac_ic_trash" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/arac_dlg_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityHeading="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center_horizontal"
+            android:includeFontPadding="false"
+            android:textColor="?attr/arac_textPrimary"
+            android:textSize="19sp" />
+
+        <TextView
+            android:id="@+id/arac_dlg_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="center_horizontal"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="3dp"
+            android:textColor="?attr/arac_textMuted"
+            android:textSize="14sp" />
+
+        <include layout="@layout/arac_dlg_buttons" />
+    </LinearLayout>
+</FrameLayout>

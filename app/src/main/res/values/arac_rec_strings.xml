@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit one record (RecordEditActivity). -->
+<resources>
+    <string name="arac_rec_title_new">New record</string>
+    <string name="arac_rec_title_edit">Edit record</string>
+    <string name="arac_rec_kind_label">Record type</string>
+
+    <!-- Common -->
+    <string name="arac_rec_section_general">General</string>
+    <string name="arac_rec_date">Date</string>
+    <string name="arac_rec_date_dialog">Record date</string>
+    <string name="arac_rec_today_value">Today · %1$s</string>
+    <string name="arac_rec_yesterday">Yesterday</string>
+    <string name="arac_rec_two_days">2 days ago</string>
+    <string name="arac_rec_week_ago">1 week ago</string>
+    <string name="arac_rec_month_ago">1 month ago</string>
+    <string name="arac_rec_km">Odometer</string>
+    <string name="arac_rec_km_last">Last: %1$s</string>
+    <string name="arac_rec_km_none">No odometer value yet</string>
+    <string name="arac_rec_km_lower">Lower than the vehicle\'s current %1$s. That\'s fine for an old record; the vehicle\'s odometer won\'t go down.</string>
+
+    <!-- Fuel -->
+    <string name="arac_rec_section_fuel">Fill-up</string>
+    <string name="arac_rec_liters">Litres</string>
+    <string name="arac_rec_energy">Energy</string>
+    <string name="arac_rec_unit_l">L</string>
+    <string name="arac_rec_unit_kwh">kWh</string>
+    <string name="arac_rec_price">Unit price</string>
+    <string name="arac_rec_price_suffix">%1$s/%2$s</string>
+    <string name="arac_rec_total">Total</string>
+    <string name="arac_rec_auto_hint">Enter any two of them, the third is filled in.</string>
+    <string name="arac_rec_full">Full tank</string>
+    <string name="arac_rec_full_sub">Consumption is calculated between full fill-ups</string>
+    <string name="arac_rec_full_charge">Full charge</string>
+    <string name="arac_rec_full_charge_sub">Consumption is calculated between full charges</string>
+    <string name="arac_rec_consumption">Since the last full tank: %1$s · %2$s</string>
+    <string name="arac_rec_per100_kwh">%1$s kWh/100 km</string>
+    <string name="arac_rec_err_fuel">Enter the amount or the total</string>
+
+    <!-- Service / expense -->
+    <string name="arac_rec_section_service">What was done</string>
+    <string name="arac_rec_section_expense">Category</string>
+    <string name="arac_rec_section_details">Details</string>
+    <string name="arac_rec_title_label">Title</string>
+    <string name="arac_rec_cost">Cost</string>
+    <string name="arac_rec_err_expense">Enter a cost, a title or pick a category</string>
+    <string name="arac_rec_err_number">Not a valid number</string>
+    <string name="arac_rec_update_item">Update reminder (%1$s)</string>
+    <string name="arac_rec_update_item_sub">The next due date and km are worked out from this record</string>
+
+    <!-- Delete -->
+    <string name="arac_rec_delete">Delete record</string>
+    <string name="arac_rec_delete_title">Delete this record?</string>
+    <string name="arac_rec_delete_message">It will be removed from the history and the statistics. This can\'t be undone.</string>
+</resources>

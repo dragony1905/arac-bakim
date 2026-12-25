@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AracDialogs metinleri (sayı, tarih ve seçim pencereleri). -->
+<resources>
+    <string name="arac_dlg_today">Bugün</string>
+    <string name="arac_dlg_plus_1m">+1 ay</string>
+    <string name="arac_dlg_plus_6m">+6 ay</string>
+    <string name="arac_dlg_plus_1y">+1 yıl</string>
+    <string name="arac_dlg_plus_2y">+2 yıl</string>
+    <string name="arac_dlg_no_date">Tarih yok</string>
+    <string name="arac_dlg_invalid_date">Geçersiz tarih</string>
+    <string name="arac_dlg_type_date">Bir tarih yazın ya da aşağıdan seçin</string>
+    <string name="arac_dlg_day">Gün</string>
+    <string name="arac_dlg_month">Ay</string>
+    <string name="arac_dlg_year">Yıl</string>
+    <string name="arac_dlg_day_hint">GG</string>
+    <string name="arac_dlg_month_hint">AA</string>
+    <string name="arac_dlg_year_hint">YYYY</string>
+    <string name="arac_dlg_value">Değer</string>
+    <string name="arac_dlg_enter_number">Bir sayı girin</string>
+    <string name="arac_dlg_chart_empty">Henüz veri yok</string>
+</resources>

@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit a vehicle: blobs behind, a scrolling column of glass cards, Save pill fixed at the
+     bottom (kept above the keyboard and the navigation bar by VehicleEditActivity's insets code).
+     Card / box backgrounds, chips, swatches and reminder rows are set up in code. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/arac_veh_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.aracbakim.ui.AracBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/arac_veh_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/arac_veh_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="110dp">
+
+            <!-- Top bar -->
+            <ImageView
+                android:id="@+id/arac_veh_back"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:contentDescription="@string/arac_back"
+                android:focusable="true"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/arac_ic_back"
+                app:tint="?attr/arac_textPrimary" />
+
+            <TextView
+                android:id="@+id/arac_veh_title"
+                style="@style/Arac.Text.LargeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_veh_title_new" />
+
+            <!-- ============ Basics ============ -->
+            <TextView
+                style="@style/Arac.Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="8dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_veh_section_basics" />
+
+            <LinearLayout
+                android:id="@+id/arac_veh_card_basics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="14dp"
+                android:paddingTop="14dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="16dp">
+
+                <TextView
+                    android:id="@+id/arac_veh_name_label"
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginBottom="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:labelFor="@+id/arac_veh_name"
+                    android:text="@string/arac_veh_name" />
+
+                <EditText
+                    android:id="@+id/arac_veh_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_medium"
+                    android:hint="@string/arac_veh_name_hint"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:maxLength="40"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_veh_plate"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:singleLine="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/arac_veh_name_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="6dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:labelFor="@+id/arac_veh_plate"
+                    android:text="@string/arac_veh_plate" />
+
+                <EditText
+                    android:id="@+id/arac_veh_plate"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:hint="@string/arac_veh_plate_hint"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapCharacters|textNoSuggestions"
+                    android:letterSpacing="0.04"
+                    android:maxLength="14"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_veh_model"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:singleLine="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textSize="16sp" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:labelFor="@+id/arac_veh_model"
+                    android:text="@string/arac_veh_model" />
+
+                <EditText
+                    android:id="@+id/arac_veh_model"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_medium"
+                    android:hint="@string/arac_veh_model_hint"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapWords"
+                    android:maxLength="40"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_veh_year"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:singleLine="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textSize="16sp" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:labelFor="@+id/arac_veh_year"
+                    android:text="@string/arac_veh_year" />
+
+                <EditText
+                    android:id="@+id/arac_veh_year"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:fontFeatureSettings="tnum"
+                    android:hint="@string/arac_veh_year_hint"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_veh_km"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:singleLine="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/arac_veh_year_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="6dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="9dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/arac_veh_type" />
+
+                <com.dragony.aracbakim.ui.AracFlowLayout
+                    android:id="@+id/arac_veh_types"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="9dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/arac_veh_fuel" />
+
+                <com.dragony.aracbakim.ui.AracFlowLayout
+                    android:id="@+id/arac_veh_fuels"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/arac_veh_color" />
+
+                <LinearLayout
+                    android:id="@+id/arac_veh_colors"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </LinearLayout>
+
+            <!-- ============ Odometer ============ -->
+            <TextView
+                style="@style/Arac.Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="8dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_veh_section_km" />
+
+            <LinearLayout
+                android:id="@+id/arac_veh_card_km"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="14dp"
+                android:paddingTop="14dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="14dp">
+
+                <LinearLayout
+                    android:id="@+id/arac_veh_km_box"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="18dp"
+                    android:paddingEnd="18dp">
+
+                    <EditText
+                        android:id="@+id/arac_veh_km"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:fontFamily="@font/inter_bold"
+                        android:fontFeatureSettings="tnum"
+                        android:hint="@string/arac_veh_km_hint"
+                        android:imeOptions="actionDone"
+                        android:importantForAutofill="no"
+                        android:inputType="number"
+                        android:maxLength="7"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textColor="?attr/arac_textPrimary"
+                        android:textColorHint="?attr/arac_textMuted"
+                        android:textSize="24sp" />
+
+                    <TextView
+                        android:id="@+id/arac_veh_km_suffix"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/inter_semibold"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:text="@string/arac_km_unit"
+                        android:textColor="?attr/arac_textMuted"
+                        android:textSize="17sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/arac_veh_km_hint_line"
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="8dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/arac_veh_km_help" />
+
+                <TextView
+                    android:id="@+id/arac_veh_km_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="6dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- ============ Reminders (new vehicle only) ============ -->
+            <LinearLayout
+                android:id="@+id/arac_veh_reminders_block"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="26dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_veh_section_reminders" />
+
+                <LinearLayout
+                    android:id="@+id/arac_veh_card_reminders"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/arac_veh_reminders_footer" />
+            </LinearLayout>
+
+            <!-- ============ Danger zone (existing vehicle only) ============ -->
+            <LinearLayout
+                android:id="@+id/arac_veh_danger_block"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="26dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_veh_section_danger" />
+
+                <LinearLayout
+                    android:id="@+id/arac_veh_card_danger"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/arac_veh_delete"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center_vertical"
+                        android:minHeight="58dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="14dp"
+                        android:paddingTop="11dp"
+                        android:paddingEnd="14dp"
+                        android:paddingBottom="11dp">
+
+                        <FrameLayout
+                            android:id="@+id/arac_veh_delete_tile"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:importantForAccessibility="no">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="center"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/arac_ic_trash"
+                                app:tint="#FFFFFFFF" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="14dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/inter_semibold"
+                                android:includeFontPadding="false"
+                                android:text="@string/arac_veh_delete"
+                                android:textColor="#FFFF3B30"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:fontFamily="@font/inter_regular"
+                                android:includeFontPadding="false"
+                                android:lineSpacingExtra="2dp"
+                                android:text="@string/arac_veh_delete_sub"
+                                android:textColor="?attr/arac_textMuted"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Save pill, fixed at the bottom -->
+    <FrameLayout
+        android:id="@+id/arac_veh_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:paddingStart="20dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/arac_veh_save"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/arac_save"
+            android:textColor="#FFFFFFFF"
+            android:textSize="17sp" />
+    </FrameLayout>
+</FrameLayout>

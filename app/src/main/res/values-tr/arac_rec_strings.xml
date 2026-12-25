@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kayıt ekle / düzenle (RecordEditActivity). -->
+<resources>
+    <string name="arac_rec_title_new">Yeni kayıt</string>
+    <string name="arac_rec_title_edit">Kaydı düzenle</string>
+    <string name="arac_rec_kind_label">Kayıt türü</string>
+
+    <!-- Ortak -->
+    <string name="arac_rec_section_general">Genel</string>
+    <string name="arac_rec_date">Tarih</string>
+    <string name="arac_rec_date_dialog">Kayıt tarihi</string>
+    <string name="arac_rec_today_value">Bugün · %1$s</string>
+    <string name="arac_rec_yesterday">Dün</string>
+    <string name="arac_rec_two_days">2 gün önce</string>
+    <string name="arac_rec_week_ago">1 hafta önce</string>
+    <string name="arac_rec_month_ago">1 ay önce</string>
+    <string name="arac_rec_km">Kilometre</string>
+    <string name="arac_rec_km_last">Son: %1$s</string>
+    <string name="arac_rec_km_none">Henüz kilometre girilmedi</string>
+    <string name="arac_rec_km_lower">Aracın güncel değerinden (%1$s) düşük. Eski bir kayıt için sorun değil; aracın kilometresi düşmez.</string>
+
+    <!-- Yakıt -->
+    <string name="arac_rec_section_fuel">Yakıt alımı</string>
+    <string name="arac_rec_liters">Litre</string>
+    <string name="arac_rec_energy">Enerji</string>
+    <string name="arac_rec_unit_l">L</string>
+    <string name="arac_rec_unit_kwh">kWh</string>
+    <string name="arac_rec_price">Birim fiyat</string>
+    <string name="arac_rec_price_suffix">%1$s/%2$s</string>
+    <string name="arac_rec_total">Toplam</string>
+    <string name="arac_rec_auto_hint">Herhangi ikisini girin, üçüncüsü kendiliğinden dolar.</string>
+    <string name="arac_rec_full">Depo full</string>
+    <string name="arac_rec_full_sub">Tüketim, iki full dolum arasında hesaplanır</string>
+    <string name="arac_rec_full_charge">Tam şarj</string>
+    <string name="arac_rec_full_charge_sub">Tüketim, iki tam şarj arasında hesaplanır</string>
+    <string name="arac_rec_consumption">Son full dolumdan beri: %1$s · %2$s</string>
+    <string name="arac_rec_per100_kwh">%1$s kWh/100 km</string>
+    <string name="arac_rec_err_fuel">Miktarı ya da toplam tutarı girin</string>
+
+    <!-- Bakım / masraf -->
+    <string name="arac_rec_section_service">Yapılan işlem</string>
+    <string name="arac_rec_section_expense">Kategori</string>
+    <string name="arac_rec_section_details">Bilgiler</string>
+    <string name="arac_rec_title_label">Başlık</string>
+    <string name="arac_rec_cost">Tutar</string>
+    <string name="arac_rec_err_expense">Bir tutar ya da başlık girin veya kategori seçin</string>
+    <string name="arac_rec_err_number">Geçerli bir sayı değil</string>
+    <string name="arac_rec_update_item">Hatırlatıcıyı güncelle (%1$s)</string>
+    <string name="arac_rec_update_item_sub">Sonraki tarih ve km bu kayda göre hesaplanır</string>
+
+    <!-- Sil -->
+    <string name="arac_rec_delete">Kaydı sil</string>
+    <string name="arac_rec_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="arac_rec_delete_message">Geçmişten ve istatistiklerden kaldırılır. Bu işlem geri alınamaz.</string>
+</resources>

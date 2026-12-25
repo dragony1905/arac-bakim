@@ -1,0 +1,968 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit one record (RecordEditActivity): blobs behind, a scrolling form of grouped glass cards,
+     the Save pill fixed at the bottom above the keyboard and the navigation bar.
+     Card backgrounds, tiles, chips and the shown groups are set up in RecordEditActivity. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/arac_rec_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.aracbakim.ui.AracBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/arac_rec_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/arac_rec_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="100dp">
+
+            <ImageView
+                android:id="@+id/arac_rec_back"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:contentDescription="@string/arac_back"
+                android:focusable="true"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/arac_ic_back"
+                app:tint="?attr/arac_textPrimary" />
+
+            <TextView
+                android:id="@+id/arac_rec_heading"
+                style="@style/Arac.Text.LargeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_rec_title_new" />
+
+            <TextView
+                android:id="@+id/arac_rec_vehicle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="6dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/inter_medium"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="?attr/arac_textMuted"
+                android:textSize="15sp" />
+
+            <com.dragony.aracbakim.ui.AracSegmentedControl
+                android:id="@+id/arac_rec_kind"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="22dp"
+                android:contentDescription="@string/arac_rec_kind_label" />
+
+            <TextView
+                style="@style/Arac.Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_rec_section_general" />
+
+            <LinearLayout
+                android:id="@+id/arac_rec_card_general"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="58dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingTop="11dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="11dp">
+
+                    <FrameLayout
+                        android:id="@+id/arac_rec_date_tile"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:importantForAccessibility="no">
+
+                        <ImageView
+                            android:id="@+id/arac_rec_date_icon"
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/arac_rec_ic_calendar" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:text="@string/arac_rec_date"
+                        android:textColor="?attr/arac_textPrimary"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/arac_rec_date_value"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:textColor="?attr/arac_textMuted"
+                        android:textSize="15sp" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="6dp"
+                        android:alpha="0.7"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/arac_ic_chevron_right"
+                        app:tint="?attr/arac_textMuted" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/arac_rec_div_general"
+                    android:layout_width="match_parent"
+                    android:layout_height="0.6dp"
+                    android:layout_marginStart="58dp"
+                    android:importantForAccessibility="no" />
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_row_km"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="58dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="16dp">
+
+                    <FrameLayout
+                        android:id="@+id/arac_rec_km_tile"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:importantForAccessibility="no">
+
+                        <ImageView
+                            android:id="@+id/arac_rec_km_icon"
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/arac_rec_ic_gauge" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/arac_rec_km_label"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_km"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_km_helper"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/inter_regular"
+                            android:includeFontPadding="false"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/arac_rec_km"
+                        android:layout_width="wrap_content"
+                        android:minWidth="96dp"
+                        android:maxWidth="170dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:autofillHints=""
+                        android:background="@null"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:fontFamily="@font/inter_semibold"
+                        android:fontFeatureSettings="tnum"
+                        android:gravity="end|center_vertical"
+                        android:hint="0"
+                        android:imeOptions="actionNext|flagNoExtractUi"
+                        android:importantForAutofill="no"
+                        android:includeFontPadding="false"
+                        android:inputType="number"
+                        android:maxLength="9"
+                        android:maxLines="1"
+                        android:paddingStart="6dp"
+                        android:paddingTop="16dp"
+                        android:paddingEnd="0dp"
+                        android:paddingBottom="16dp"
+                        android:textColor="?attr/arac_textPrimary"
+                        android:textColorHint="?attr/arac_textMuted"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/arac_rec_km_suffix"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAccessibility="no"
+                        android:includeFontPadding="false"
+                        android:text="@string/arac_km_unit"
+                        android:textColor="?attr/arac_textMuted"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/arac_rec_km_warn"
+                style="@style/Arac.Text.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:lineSpacingExtra="2dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/arac_rec_group_fuel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/arac_rec_fuel_section"
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_rec_section_fuel" />
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_card_fuel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_liters"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <TextView
+                            android:id="@+id/arac_rec_liters_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_liters"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <EditText
+                            android:id="@+id/arac_rec_liters"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:autofillHints=""
+                            android:background="@null"
+                            android:digits="0123456789.,"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:fontFamily="@font/inter_semibold"
+                            android:fontFeatureSettings="tnum"
+                            android:gravity="end|center_vertical"
+                            android:hint="0"
+                            android:imeOptions="actionNext|flagNoExtractUi"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="numberDecimal"
+                            android:maxLength="12"
+                            android:maxLines="1"
+                            android:paddingStart="6dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="0dp"
+                            android:paddingBottom="16dp"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textColorHint="?attr/arac_textMuted"
+                            android:textSize="17sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_liters_suffix"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:importantForAccessibility="no"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_unit_l"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/arac_rec_div_fuel1"
+                        android:layout_width="match_parent"
+                        android:layout_height="0.6dp"
+                        android:layout_marginStart="16dp"
+                        android:importantForAccessibility="no" />
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_price"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <TextView
+                            android:id="@+id/arac_rec_price_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_price"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <EditText
+                            android:id="@+id/arac_rec_price"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:autofillHints=""
+                            android:background="@null"
+                            android:digits="0123456789.,"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:fontFamily="@font/inter_semibold"
+                            android:fontFeatureSettings="tnum"
+                            android:gravity="end|center_vertical"
+                            android:hint="0"
+                            android:imeOptions="actionNext|flagNoExtractUi"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="numberDecimal"
+                            android:maxLength="12"
+                            android:maxLines="1"
+                            android:paddingStart="6dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="0dp"
+                            android:paddingBottom="16dp"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textColorHint="?attr/arac_textMuted"
+                            android:textSize="17sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_price_suffix"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:importantForAccessibility="no"
+                            android:includeFontPadding="false"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/arac_rec_div_fuel2"
+                        android:layout_width="match_parent"
+                        android:layout_height="0.6dp"
+                        android:layout_marginStart="16dp"
+                        android:importantForAccessibility="no" />
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_total"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <TextView
+                            android:id="@+id/arac_rec_total_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_total"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <EditText
+                            android:id="@+id/arac_rec_total"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:autofillHints=""
+                            android:background="@null"
+                            android:digits="0123456789.,"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:fontFamily="@font/inter_semibold"
+                            android:fontFeatureSettings="tnum"
+                            android:gravity="end|center_vertical"
+                            android:hint="0"
+                            android:imeOptions="actionNext|flagNoExtractUi"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="numberDecimal"
+                            android:maxLength="12"
+                            android:maxLines="1"
+                            android:paddingStart="6dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="0dp"
+                            android:paddingBottom="16dp"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textColorHint="?attr/arac_textMuted"
+                            android:textSize="17sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_total_suffix"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:importantForAccessibility="no"
+                            android:includeFontPadding="false"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/arac_rec_div_fuel3"
+                        android:layout_width="match_parent"
+                        android:layout_height="0.6dp"
+                        android:layout_marginStart="16dp"
+                        android:importantForAccessibility="no" />
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_full"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="60dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/arac_rec_full_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/inter_medium"
+                                android:includeFontPadding="false"
+                                android:text="@string/arac_rec_full"
+                                android:textColor="?attr/arac_textPrimary"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/arac_rec_full_sub"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:fontFamily="@font/inter_regular"
+                                android:includeFontPadding="false"
+                                android:lineSpacingExtra="2dp"
+                                android:text="@string/arac_rec_full_sub"
+                                android:textColor="?attr/arac_textMuted"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <com.dragony.aracbakim.ui.AracSwitch
+                            android:id="@+id/arac_rec_full"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/arac_rec_fuel_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/arac_rec_auto_hint"
+                    style="@style/Arac.Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/arac_rec_auto_hint"
+                    android:visibility="visible" />
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_consumption_box"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="12dp"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:id="@+id/arac_rec_consumption_icon"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/arac_rec_ic_drop" />
+
+                    <TextView
+                        android:id="@+id/arac_rec_consumption"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:accessibilityLiveRegion="polite"
+                        android:fontFamily="@font/inter_medium"
+                        android:includeFontPadding="false"
+                        android:lineSpacingExtra="2dp"
+                        android:textColor="?attr/arac_textPrimary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arac_rec_group_service"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_rec_section_service" />
+
+                <com.dragony.aracbakim.ui.AracFlowLayout
+                    android:id="@+id/arac_rec_service_types"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="2dp"
+                    android:paddingEnd="2dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arac_rec_group_expense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_rec_section_expense" />
+
+                <com.dragony.aracbakim.ui.AracFlowLayout
+                    android:id="@+id/arac_rec_expense_types"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="2dp"
+                    android:paddingEnd="2dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arac_rec_group_details"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Arac.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/arac_rec_section_details" />
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_card_details"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <TextView
+                            android:id="@+id/arac_rec_title_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_title_label"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <EditText
+                            android:id="@+id/arac_rec_title"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:autofillHints=""
+                            android:background="@null"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:fontFamily="@font/inter_semibold"
+                            android:fontFeatureSettings="tnum"
+                            android:gravity="end|center_vertical"
+                            android:hint="@string/arac_optional"
+                            android:imeOptions="actionNext|flagNoExtractUi"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="textCapSentences"
+                            android:maxLength="60"
+                            android:maxLines="1"
+                            android:paddingStart="6dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="0dp"
+                            android:paddingBottom="16dp"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textColorHint="?attr/arac_textMuted"
+                            android:textSize="17sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/arac_rec_div_details"
+                        android:layout_width="match_parent"
+                        android:layout_height="0.6dp"
+                        android:layout_marginStart="16dp"
+                        android:importantForAccessibility="no" />
+
+                    <LinearLayout
+                        android:id="@+id/arac_rec_row_cost"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="56dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <TextView
+                            android:id="@+id/arac_rec_cost_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text="@string/arac_rec_cost"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <EditText
+                            android:id="@+id/arac_rec_cost"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:autofillHints=""
+                            android:background="@null"
+                            android:digits="0123456789.,"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:fontFamily="@font/inter_semibold"
+                            android:fontFeatureSettings="tnum"
+                            android:gravity="end|center_vertical"
+                            android:hint="0"
+                            android:imeOptions="actionNext|flagNoExtractUi"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="numberDecimal"
+                            android:maxLength="12"
+                            android:maxLines="1"
+                            android:paddingStart="6dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="0dp"
+                            android:paddingBottom="16dp"
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textColorHint="?attr/arac_textMuted"
+                            android:textSize="17sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_cost_suffix"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:importantForAccessibility="no"
+                            android:includeFontPadding="false"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/arac_rec_detail_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arac_rec_card_update"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/arac_rec_row_update"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="60dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="12dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/arac_rec_update_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:includeFontPadding="false"
+                            android:text=""
+                            android:textColor="?attr/arac_textPrimary"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/arac_rec_update_sub"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/inter_regular"
+                            android:includeFontPadding="false"
+                            android:lineSpacingExtra="2dp"
+                            android:text="@string/arac_rec_update_item_sub"
+                            android:textColor="?attr/arac_textMuted"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <com.dragony.aracbakim.ui.AracSwitch
+                        android:id="@+id/arac_rec_update_item"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/Arac.Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:accessibilityHeading="true"
+                android:text="@string/arac_section_note" />
+
+            <LinearLayout
+                android:id="@+id/arac_rec_card_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/arac_rec_note"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints=""
+                    android:background="@null"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="top|start"
+                    android:hint="@string/arac_note_hint"
+                    android:imeOptions="flagNoExtractUi"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:lineSpacingExtra="3dp"
+                    android:maxLength="500"
+                    android:minLines="3"
+                    android:paddingStart="16dp"
+                    android:paddingTop="14dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="14dp"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arac_rec_delete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:clickable="true"
+                android:contentDescription="@string/arac_rec_delete"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="56dp"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:visibility="gone">
+
+                    <FrameLayout
+                        android:id="@+id/arac_rec_delete_tile"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:importantForAccessibility="no">
+
+                        <ImageView
+                            android:id="@+id/arac_rec_delete_icon"
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/arac_ic_trash" />
+                    </FrameLayout>
+
+                <TextView
+                    android:id="@+id/arac_rec_delete_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_semibold"
+                    android:importantForAccessibility="no"
+                    android:includeFontPadding="false"
+                    android:text="@string/arac_rec_delete"
+                    android:textColor="#FFFF3B30"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@+id/arac_rec_save"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="16dp"
+        android:clickable="true"
+        android:elevation="6dp"
+        android:focusable="true"
+        android:fontFamily="@font/inter_semibold"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="@string/arac_save"
+        android:textColor="#FFFFFFFF"
+        android:textSize="17sp" />
+</FrameLayout>

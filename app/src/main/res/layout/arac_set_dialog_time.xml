@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glass sheet for "Reminder time": preset pills (filled in from SettingsActivity), then an
+     hour and a minute box to type any time. The EditTexts are declared here on purpose:
+     boxes built from code would not always take focus. Backgrounds are set from code. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="28dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="28dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:id="@+id/arac_set_time_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="18dp">
+
+        <FrameLayout
+            android:id="@+id/arac_set_time_icon_tile"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:importantForAccessibility="no">
+
+            <ImageView
+                android:id="@+id/arac_set_time_icon"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/arac_ic_clock"
+                app:tint="?attr/arac_accent" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/arac_set_time_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityHeading="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center_horizontal"
+            android:includeFontPadding="false"
+            android:text="@string/arac_set_time_title"
+            android:textColor="?attr/arac_textPrimary"
+            android:textSize="19sp" />
+
+        <TextView
+            android:id="@+id/arac_set_time_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="center_horizontal"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/arac_set_time_message"
+            android:textColor="?attr/arac_textMuted"
+            android:textSize="14sp" />
+
+        <!-- Two rows of three preset pills, built in SettingsActivity -->
+        <LinearLayout
+            android:id="@+id/arac_set_time_presets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/arac_set_time_hour"
+                android:layout_width="84dp"
+                android:layout_height="56dp"
+                android:contentDescription="@string/arac_set_time_hour"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:hint="@string/arac_set_time_hour_hint"
+                android:imeOptions="actionNext"
+                android:importantForAutofill="no"
+                android:includeFontPadding="false"
+                android:inputType="number"
+                android:maxLength="2"
+                android:maxLines="1"
+                android:nextFocusForward="@+id/arac_set_time_minute"
+                android:padding="0dp"
+                android:selectAllOnFocus="true"
+                android:textColor="?attr/arac_textPrimary"
+                android:textColorHint="?attr/arac_textMuted"
+                android:textCursorDrawable="@null"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:fontFamily="@font/inter_bold"
+                android:importantForAccessibility="no"
+                android:includeFontPadding="false"
+                android:text=":"
+                android:textColor="?attr/arac_textPrimary"
+                android:textSize="22sp" />
+
+            <EditText
+                android:id="@+id/arac_set_time_minute"
+                android:layout_width="84dp"
+                android:layout_height="56dp"
+                android:contentDescription="@string/arac_set_time_minute"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:hint="@string/arac_set_time_minute_hint"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:includeFontPadding="false"
+                android:inputType="number"
+                android:maxLength="2"
+                android:maxLines="1"
+                android:padding="0dp"
+                android:selectAllOnFocus="true"
+                android:textColor="?attr/arac_textPrimary"
+                android:textColorHint="?attr/arac_textMuted"
+                android:textCursorDrawable="@null"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/arac_set_time_cancel"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="@string/arac_set_cancel"
+                android:textColor="?attr/arac_textPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/arac_set_time_save"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="@string/arac_set_save"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

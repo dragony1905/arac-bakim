@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ana ekran -->
+    <string name="arac_main_title">Araçlarım</string>
+    <string name="arac_main_fab">Ekle</string>
+    <string name="arac_main_notif_banner">Bildirimler kapalı, hatırlatıcılar sana ulaşamaz.</string>
+    <string name="arac_main_notif_banner_action">Aç</string>
+
+    <string name="arac_main_welcome_title">Aracını ekle</string>
+    <string name="arac_main_welcome_text">Yağ değişimi, muayene, sigorta ve MTV zamanı gelmeden hatırlatalım; yakıt ve masrafların da tek yerde dursun.</string>
+    <string name="arac_main_add_vehicle">Araç ekle</string>
+    <string name="arac_main_edit_vehicle">Aracı düzenle</string>
+
+    <!-- Kilometre -->
+    <string name="arac_main_odometer">Kilometre</string>
+    <string name="arac_main_km_enter">Km gir</string>
+    <string name="arac_main_km_tap">Güncel km\'yi girmek için dokun</string>
+    <string name="arac_main_updated_today">Güncellendi: bugün</string>
+    <string name="arac_main_updated_yesterday">Güncellendi: dün</string>
+    <plurals name="arac_main_updated_days">
+        <item quantity="one">Güncellendi: %1$d gün önce</item>
+        <item quantity="other">Güncellendi: %1$d gün önce</item>
+    </plurals>
+    <string name="arac_main_km_nudge">Km\'yi güncellemeyi unutma</string>
+    <string name="arac_main_km_title">Güncel km</string>
+    <string name="arac_main_km_message">Göstergedeki sayıyı yaz ya da yapılan yolu ekle.</string>
+    <string name="arac_main_km_desc">Kilometre %1$s, %2$s. Güncellemek için dokun.</string>
+    <string name="arac_main_ring_desc">Sıradaki: %1$s, %2$s</string>
+
+    <!-- Hızlı işlemler -->
+    <string name="arac_main_quick_fuel">Yakıt</string>
+    <string name="arac_main_quick_service">Bakım</string>
+    <string name="arac_main_quick_expense">Masraf</string>
+    <string name="arac_main_quick_km">Km</string>
+
+    <!-- Sekmeler -->
+    <string name="arac_main_tab_reminders">Hatırlatıcılar</string>
+    <string name="arac_main_tab_history">Geçmiş</string>
+    <string name="arac_main_tab_stats">İstatistik</string>
+
+    <!-- Hatırlatıcılar -->
+    <string name="arac_main_sec_overdue">Gecikti</string>
+    <string name="arac_main_sec_soon">Yaklaşıyor</string>
+    <string name="arac_main_sec_planned">Planlı</string>
+    <string name="arac_main_sec_done">Tamamlanan</string>
+    <string name="arac_main_add_item">Hatırlatıcı ekle</string>
+    <string name="arac_main_add_item_title">Neyi hatırlatalım?</string>
+    <string name="arac_main_rem_empty_title">Henüz hatırlatıcı yok</string>
+    <string name="arac_main_rem_empty_text">Yağ değişimi, muayene, sigorta ya da MTV ekle; zamanı gelmeden hatırlatalım.</string>
+    <string name="arac_main_once">Tek seferlik</string>
+    <string name="arac_main_est">≈ %1$s</string>
+
+    <!-- Geçmiş -->
+    <string name="arac_main_filter_all">Tümü</string>
+    <string name="arac_main_filter_service">Bakım</string>
+    <string name="arac_main_filter_fuel">Yakıt</string>
+    <string name="arac_main_filter_expense">Masraf</string>
+    <string name="arac_main_add_record">Kayıt ekle</string>
+    <string name="arac_main_hist_empty_title">Henüz kayıt yok</string>
+    <string name="arac_main_hist_empty_text">Yakıt alımlarını, bakımları ve diğer masrafları kaydet; paranın nereye gittiğini gör.</string>
+    <string name="arac_main_hist_filter_empty">Bu türde kayıt yok</string>
+
+    <!-- İstatistik -->
+    <string name="arac_main_stat_empty_title">Henüz hesaplanacak bir şey yok</string>
+    <string name="arac_main_stat_empty_text">Yakıt ve masraf kaydettikçe istatistikler burada görünür.</string>
+    <string name="arac_main_stat_month">Bu ay</string>
+    <string name="arac_main_stat_year">Bu yıl</string>
+    <string name="arac_main_stat_consumption">Ortalama tüketim</string>
+    <string name="arac_main_stat_last">Son: %1$s</string>
+    <string name="arac_main_stat_need_fills">2 tam depo kaydı gerekir</string>
+    <string name="arac_main_stat_per_km">Km başına</string>
+    <string name="arac_main_stat_per_km_sub">Tüm masraflar</string>
+    <string name="arac_main_stat_need_km">Km\'li kayıt gerekir</string>
+    <string name="arac_main_stat_12m">Son 12 ay</string>
+    <string name="arac_main_stat_breakdown">Harcama dağılımı</string>
+    <string name="arac_main_stat_liters">Toplam</string>
+    <string name="arac_main_stat_fills">Dolum</string>
+    <string name="arac_main_stat_price">Ortalama fiyat</string>
+    <string name="arac_main_stat_price_sub">litre başına</string>
+    <string name="arac_main_per_liter">%1$s/L</string>
+    <string name="arac_main_percent">%%%1$d</string>
+    <plurals name="arac_main_records">
+        <item quantity="one">%1$d kayıt</item>
+        <item quantity="other">%1$d kayıt</item>
+    </plurals>
+    <plurals name="arac_main_fills">
+        <item quantity="one">dolum</item>
+        <item quantity="other">dolum</item>
+    </plurals>
+
+    <!-- Ekle menüsü (+ düğmesi) -->
+    <string name="arac_main_menu_title">Ekle</string>
+    <string name="arac_main_menu_fuel">Yakıt kaydı</string>
+    <string name="arac_main_menu_fuel_sub">Litre, fiyat ve km</string>
+    <string name="arac_main_menu_service">Bakım kaydı</string>
+    <string name="arac_main_menu_service_sub">Yapılan iş: yağ, filtre, lastik…</string>
+    <string name="arac_main_menu_expense">Masraf</string>
+    <string name="arac_main_menu_expense_sub">Tamir, otopark, köprü-otoyol, ceza…</string>
+    <string name="arac_main_menu_item">Hatırlatıcı</string>
+    <string name="arac_main_menu_item_sub">Muayene, sigorta, MTV, yağ…</string>
+    <string name="arac_main_menu_km">Km güncelle</string>
+    <string name="arac_main_menu_vehicle">Yeni araç</string>
+    <string name="arac_main_menu_vehicle_sub">Başka bir araba ya da motosiklet ekle</string>
+
+    <!-- Bildirimler -->
+    <string name="arac_main_notif_overdue">Süresi geçti</string>
+    <string name="arac_main_notif_km_left">%1$s km kaldı (%2$s km)</string>
+    <string name="arac_main_notif_km_over">Süresi geçti · %1$s km aşıldı</string>
+    <string name="arac_main_notif_nudge_title">Km bilgisini güncelle</string>
+    <string name="arac_main_notif_nudge_text">%1$s: km en son %2$d gün önce girildi. Km hatırlatıcıları zamanında gelsin diye güncelle.</string>
+</resources>

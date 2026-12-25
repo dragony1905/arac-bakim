@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One line of the cost breakdown: emoji, name, amount and a share bar under it. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="14dp"
+    android:focusable="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/arac_main_share_emoji"
+            android:layout_width="26dp"
+            android:layout_height="wrap_content"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/arac_main_share_name"
+            style="@style/Arac.Text.Body"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/arac_main_share_amount"
+            style="@style/Arac.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:fontFamily="@font/inter_semibold"
+            android:fontFeatureSettings="tnum"
+            android:maxLines="1"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <com.dragony.aracbakim.ui.AracLineBar
+        android:id="@+id/arac_main_share_bar"
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="8dp"
+        android:importantForAccessibility="no" />
+</LinearLayout>

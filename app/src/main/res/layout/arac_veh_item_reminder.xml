@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One ready-made reminder in the new-vehicle screen: emoji tile, title + subtitle, switch, and
+     (while the switch is on) a value row and, for the oil change, interval pills.
+     VehicleEditActivity gives the switch its own id (arac_veh_sw_*). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/arac_veh_rem_head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="62dp"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="11dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="11dp">
+
+        <FrameLayout
+            android:id="@+id/arac_veh_rem_tile"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:importantForAccessibility="no">
+
+            <TextView
+                android:id="@+id/arac_veh_rem_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:includeFontPadding="false"
+                android:textSize="19sp" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/arac_veh_rem_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:includeFontPadding="false"
+                android:textColor="?attr/arac_textPrimary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/arac_veh_rem_sub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/inter_regular"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="2dp"
+                android:textColor="?attr/arac_textMuted"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <com.dragony.aracbakim.ui.AracSwitch
+            android:id="@+id/arac_veh_rem_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/arac_veh_rem_detail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="66dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="14dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/arac_veh_rem_value_row"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="12dp">
+
+            <TextView
+                android:id="@+id/arac_veh_rem_value_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:fontFamily="@font/inter_regular"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="?attr/arac_textMuted"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/arac_veh_rem_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/inter_semibold"
+                android:fontFeatureSettings="tnum"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="?attr/arac_accent"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/arac_veh_rem_chevron"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="4dp"
+                android:alpha="0.7"
+                android:importantForAccessibility="no"
+                android:src="@drawable/arac_ic_chevron_right" />
+        </LinearLayout>
+
+        <com.dragony.aracbakim.ui.AracFlowLayout
+            android:id="@+id/arac_veh_rem_pills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/arac_veh_rem_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="9dp"
+            android:fontFamily="@font/inter_regular"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:textColor="?attr/arac_textMuted"
+            android:textSize="13sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

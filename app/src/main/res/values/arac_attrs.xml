@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arac theme attributes. Set by Theme.Arac and changed by the ThemeOverlay.Arac.* overlays. -->
+<resources>
+    <attr name="arac_glassFill" format="color|reference" />
+    <attr name="arac_glassStroke" format="color|reference" />
+    <attr name="arac_glassSheen" format="color|reference" />
+    <attr name="arac_glassPressed" format="color|reference" />
+    <attr name="arac_trackFill" format="color|reference" />
+    <attr name="arac_thumbFill" format="color|reference" />
+    <attr name="arac_textPrimary" format="color|reference" />
+    <attr name="arac_textMuted" format="color|reference" />
+    <attr name="arac_accent" format="color|reference" />
+    <attr name="arac_accent2" format="color|reference" />
+    <attr name="arac_blob1" format="color|reference" />
+    <attr name="arac_blob2" format="color|reference" />
+    <attr name="arac_blob3" format="color|reference" />
+    <attr name="arac_blob4" format="color|reference" />
+    <attr name="arac_showBlobs" format="boolean" />
+</resources>

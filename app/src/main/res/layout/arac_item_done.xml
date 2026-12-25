@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glass sheet "Mark as done" (ItemEditActivity): date row (opens AracDialogs.dateInput), odometer,
+     cost and note boxes, Cancel + Save. The EditTexts are declared here on purpose: boxes built
+     from code would not always take focus. Backgrounds are set from code. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="22dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:id="@+id/arac_item_done_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="22dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="18dp">
+
+            <FrameLayout
+                android:id="@+id/arac_item_done_icon_tile"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:importantForAccessibility="no">
+
+                <ImageView
+                    android:id="@+id/arac_item_done_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/arac_ic_check"
+                    app:tint="?attr/arac_accent" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/arac_item_done_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:accessibilityHeading="true"
+                android:fontFamily="@font/inter_semibold"
+                android:gravity="center_horizontal"
+                android:includeFontPadding="false"
+                android:text="@string/arac_item_mark_done"
+                android:textColor="?attr/arac_textPrimary"
+                android:textSize="19sp" />
+
+            <TextView
+                android:id="@+id/arac_item_done_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="center_horizontal"
+                android:includeFontPadding="false"
+                android:maxLines="2"
+                android:textColor="?attr/arac_textMuted"
+                android:textSize="14sp" />
+
+            <!-- Date -->
+            <LinearLayout
+                android:id="@+id/arac_item_done_date_row"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="18dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="12dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_medium"
+                    android:importantForAccessibility="no"
+                    android:includeFontPadding="false"
+                    android:text="@string/arac_item_done_date"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/arac_item_done_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_semibold"
+                    android:importantForAccessibility="no"
+                    android:includeFontPadding="false"
+                    android:textColor="?attr/arac_accent"
+                    android:textSize="15sp" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="6dp"
+                    android:alpha="0.7"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/arac_ic_chevron_right"
+                    app:tint="?attr/arac_textMuted" />
+            </LinearLayout>
+
+            <!-- Odometer -->
+            <LinearLayout
+                android:id="@+id/arac_item_done_km_box"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:labelFor="@+id/arac_item_done_km"
+                    android:text="@string/arac_item_done_km"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/arac_item_done_km"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center_vertical|end"
+                    android:hint="@string/arac_optional"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:includeFontPadding="false"
+                    android:inputType="number"
+                    android:maxLength="9"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_item_done_cost"
+                    android:padding="0dp"
+                    android:selectAllOnFocus="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textCursorDrawable="@null"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:importantForAccessibility="no"
+                    android:includeFontPadding="false"
+                    android:text="@string/arac_km_unit"
+                    android:textColor="?attr/arac_textMuted"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <!-- Cost -->
+            <LinearLayout
+                android:id="@+id/arac_item_done_cost_box"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:includeFontPadding="false"
+                    android:labelFor="@+id/arac_item_done_cost"
+                    android:text="@string/arac_item_done_cost"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/arac_item_done_cost"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:digits="0123456789.,"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center_vertical|end"
+                    android:hint="@string/arac_optional"
+                    android:imeOptions="actionNext"
+                    android:importantForAutofill="no"
+                    android:includeFontPadding="false"
+                    android:inputType="numberDecimal"
+                    android:maxLength="12"
+                    android:maxLines="1"
+                    android:nextFocusForward="@+id/arac_item_done_note"
+                    android:padding="0dp"
+                    android:selectAllOnFocus="true"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textColorHint="?attr/arac_textMuted"
+                    android:textCursorDrawable="@null"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/arac_item_done_currency"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:importantForAccessibility="no"
+                    android:includeFontPadding="false"
+                    android:textColor="?attr/arac_textMuted"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <!-- Note -->
+            <EditText
+                android:id="@+id/arac_item_done_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="top|start"
+                android:hint="@string/arac_note_hint"
+                android:imeOptions="flagNoEnterAction"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences|textMultiLine"
+                android:maxLength="300"
+                android:maxLines="4"
+                android:minHeight="50dp"
+                android:paddingStart="16dp"
+                android:paddingTop="14dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="14dp"
+                android:textColor="?attr/arac_textPrimary"
+                android:textColorHint="?attr/arac_textMuted"
+                android:textCursorDrawable="@null"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/arac_item_done_cancel"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/arac_cancel"
+                    android:textColor="?attr/arac_textPrimary"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/arac_item_done_save"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/inter_semibold"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/arac_save"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

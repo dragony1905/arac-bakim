@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Araç ekle / düzenle ekranı (VehicleEditActivity) -->
+<resources>
+    <string name="arac_veh_title_new">Yeni araç</string>
+    <string name="arac_veh_title_edit">Aracı düzenle</string>
+
+    <!-- Bilgiler -->
+    <string name="arac_veh_section_basics">Araç bilgileri</string>
+    <string name="arac_veh_name">Ad</string>
+    <string name="arac_veh_name_hint">Örn. Aile arabası</string>
+    <string name="arac_veh_name_error">Araca bir ad verin</string>
+    <string name="arac_veh_plate">Plaka</string>
+    <string name="arac_veh_plate_hint">Örn. 34 ABC 123</string>
+    <string name="arac_veh_model">Marka ve model</string>
+    <string name="arac_veh_model_hint">Örn. Toyota Corolla</string>
+    <string name="arac_veh_year">Model yılı</string>
+    <string name="arac_veh_year_hint">Örn. 2019</string>
+    <string name="arac_veh_year_error">%1$d ile %2$d arasında bir yıl yazın</string>
+    <string name="arac_veh_type">Tür</string>
+    <string name="arac_veh_fuel">Yakıt</string>
+    <string name="arac_veh_color">Renk</string>
+    <string name="arac_veh_color_n">Renk %1$d</string>
+
+    <!-- Kilometre -->
+    <string name="arac_veh_section_km">Kilometre</string>
+    <string name="arac_veh_km_hint">0</string>
+    <string name="arac_veh_km_help">Göstergede şu an yazan kilometreyi yazın.</string>
+    <string name="arac_veh_km_error">Kilometreyi tam sayı olarak yazın</string>
+    <string name="arac_veh_km_needed_oil">Yağ değişimi hatırlatıcısı için kilometreyi yazın</string>
+
+    <!-- Hazır hatırlatıcılar (yeni araç) -->
+    <string name="arac_veh_section_reminders">Hatırlatıcılar</string>
+    <string name="arac_veh_reminders_footer">Bunları sonra değiştirebilir, yeni hatırlatıcılar ekleyebilirsiniz.</string>
+    <string name="arac_veh_rem_pick_date">Bitiş tarihini seçince açılır</string>
+    <string name="arac_veh_end_date">Bitiş tarihi</string>
+    <string name="arac_veh_inspection_title">Muayene bitiş tarihi</string>
+    <string name="arac_veh_traffic_title">Trafik sigortası bitiş tarihi</string>
+    <string name="arac_veh_kasko_title">Kasko bitiş tarihi</string>
+    <string name="arac_veh_mtv_sub">Otomatik: Ocak ve Temmuz sonu</string>
+    <string name="arac_veh_mtv_next">Sonraki ödeme</string>
+    <string name="arac_veh_oil_last">Son yağ değişimi</string>
+    <string name="arac_veh_oil_last_title">Son yağ değişimi km</string>
+    <string name="arac_veh_oil_last_msg">Yağın en son değiştiği andaki kilometre. Boş bırakırsanız bugünkü kilometreden sayılır.</string>
+    <string name="arac_veh_oil_not_set">Girilmedi</string>
+    <string name="arac_veh_oil_next">Sonraki değişim: %1$s</string>
+    <string name="arac_veh_oil_next_unknown">Sonraki değişimi hesaplamak için kilometreyi girin</string>
+
+    <!-- Tehlikeli bölge (kayıtlı araç) -->
+    <string name="arac_veh_section_danger">Tehlikeli bölge</string>
+    <string name="arac_veh_delete">Aracı sil</string>
+    <string name="arac_veh_delete_sub">Hatırlatıcıları ve kayıtları da silinir</string>
+    <string name="arac_veh_delete_title">%1$s silinsin mi?</string>
+    <string name="arac_veh_delete_message">Bu araca ait tüm hatırlatıcılar, bakım, yakıt ve masraf kayıtları da silinir. Bu işlem geri alınamaz.</string>
+</resources>

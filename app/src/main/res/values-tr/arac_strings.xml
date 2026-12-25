@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="arac_back">Geri</string>
+    <string name="arac_selected">%1$s, seçili</string>
+    <string name="arac_settings">Ayarlar</string>
+    <string name="arac_add">Ekle</string>
+    <string name="arac_on">Açık</string>
+    <string name="arac_off">Kapalı</string>
+    <string name="arac_save">Kaydet</string>
+    <string name="arac_saved">Kaydedildi</string>
+    <string name="arac_cancel">Vazgeç</string>
+    <string name="arac_delete">Sil</string>
+    <string name="arac_deleted">Silindi</string>
+    <string name="arac_edit">Düzenle</string>
+    <string name="arac_done">Tamam</string>
+    <string name="arac_ok">Tamam</string>
+    <string name="arac_none">Yok</string>
+    <string name="arac_other_value">Diğer…</string>
+    <string name="arac_optional">İsteğe bağlı</string>
+    <string name="arac_note_hint">Not (isteğe bağlı)</string>
+    <string name="arac_section_note">Not</string>
+    <string name="arac_change">Değiştir</string>
+
+    <string name="arac_km_value">%1$s km</string>
+    <string name="arac_liters_value">%1$s L</string>
+    <string name="arac_per100_value">%1$s L/100 km</string>
+    <string name="arac_km_unit">km</string>
+    <string name="arac_km_left">km kaldı</string>
+    <string name="arac_km_over">km geçti</string>
+    <string name="arac_at_km">%1$s km\'de</string>
+    <string name="arac_every_km">her %1$s km</string>
+    <plurals name="arac_every_months">
+        <item quantity="one">her ay</item>
+        <item quantity="other">her %1$d ayda bir</item>
+    </plurals>
+    <plurals name="arac_every_years">
+        <item quantity="one">her yıl</item>
+        <item quantity="other">%1$d yılda bir</item>
+    </plurals>
+
+    <string name="arac_today">Bugün</string>
+    <string name="arac_tomorrow">Yarın</string>
+    <plurals name="arac_in_days">
+        <item quantity="one">%1$d gün sonra</item>
+        <item quantity="other">%1$d gün sonra</item>
+    </plurals>
+    <plurals name="arac_days_late">
+        <item quantity="one">%1$d gün gecikti</item>
+        <item quantity="other">%1$d gün gecikti</item>
+    </plurals>
+    <plurals name="arac_days_unit">
+        <item quantity="one">gün</item>
+        <item quantity="other">gün</item>
+    </plurals>
+    <plurals name="arac_days_late_unit">
+        <item quantity="one">gün gecikti</item>
+        <item quantity="other">gün gecikti</item>
+    </plurals>
+    <string name="arac_status_done">tamam</string>
+    <string name="arac_done_on">%1$s tarihinde yapıldı</string>
+    <string name="arac_no_due">Tarih veya km girilmedi</string>
+
+    <string name="arac_type_oil">Yağ değişimi</string>
+    <string name="arac_type_service">Periyodik bakım</string>
+    <string name="arac_type_inspection">Araç muayenesi</string>
+    <string name="arac_type_traffic">Trafik sigortası</string>
+    <string name="arac_type_kasko">Kasko</string>
+    <string name="arac_type_mtv">MTV</string>
+    <string name="arac_type_tires">Lastik değişimi</string>
+    <string name="arac_type_brakes">Fren balatası</string>
+    <string name="arac_type_belt">Triger kayışı</string>
+    <string name="arac_type_filters">Filtreler</string>
+    <string name="arac_type_battery">Akü</string>
+    <string name="arac_type_custom">Diğer</string>
+
+    <string name="arac_fuel_gasoline">Benzin</string>
+    <string name="arac_fuel_diesel">Dizel</string>
+    <string name="arac_fuel_lpg">LPG</string>
+    <string name="arac_fuel_hybrid">Hibrit</string>
+    <string name="arac_fuel_electric">Elektrik</string>
+
+    <string name="arac_vtype_car">Otomobil</string>
+    <string name="arac_vtype_suv">SUV</string>
+    <string name="arac_vtype_moto">Motosiklet</string>
+    <string name="arac_vtype_van">Hafif ticari</string>
+    <string name="arac_vtype_truck">Kamyonet</string>
+    <string name="arac_vtype_other">Diğer</string>
+
+    <string name="arac_kind_service">Bakım</string>
+    <string name="arac_kind_fuel">Yakıt</string>
+    <string name="arac_kind_expense">Masraf</string>
+    <string name="arac_exp_repair">Tamir</string>
+    <string name="arac_exp_parts">Parça</string>
+    <string name="arac_exp_wash">Yıkama</string>
+    <string name="arac_exp_parking">Otopark</string>
+    <string name="arac_exp_toll">Köprü / otoyol</string>
+    <string name="arac_exp_fine">Trafik cezası</string>
+    <string name="arac_exp_tax">Vergi ve harç</string>
+    <string name="arac_exp_insurance">Sigorta</string>
+    <string name="arac_exp_other">Diğer</string>
+
+    <string name="arac_channel">Hatırlatmalar</string>
+    <string name="arac_channel_desc">Bakım, muayene, sigorta ve vergi günlerinden önce</string>
+</resources>
