@@ -40,6 +40,6 @@ jobs:
           gh release delete son-surum --cleanup-tag --yes || true
           gh release create son-surum AracBakim.apk \
             --target "$GITHUB_SHA" \
-            --title "Önemli Günler (son sürüm / latest)" \
+            --title "Araç Bakım (son sürüm / latest)" \
             --notes "Telefona indirip kurun / Download and install on your phone. Commit: ${GITHUB_SHA::7}" \
             --latest
