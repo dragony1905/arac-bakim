@@ -1,0 +1,238 @@
+Success
+Starting: Intent { cmp=com.dragony.aracbakim/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aracbakim/.ui.MainActivity
+TotalTime: 2519
+WaitTime: 2528
+Complete
+tap id=com.dragony.aracbakim:id/arac_main_add_vehicle -1 at 160 406
+tap id=com.dragony.aracbakim:id/arac_veh_name -1 at 160 239
+typed into arac_veh_name -> 'Aile'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_plate -1 at 160 330
+typed into arac_veh_plate -> '34ABC123'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_model -1 at 160 378
+typed into arac_veh_model -> 'Corolla'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_year -1 at 160 263
+typed into arac_veh_year -> '2019'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_km -1 at 144 479
+typed into arac_veh_km -> '124580'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_sw_traffic -1 at 260 234
+tap id=com.dragony.aracbakim:id/arac_dlg_day -1 at 74 252
+typed into arac_dlg_day -> '15'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_month -1 at 144 252
+typed into arac_dlg_month -> '03'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_year -1 at 230 252
+typed into arac_dlg_year -> '2027'
+keyboard hidden
+date words: '15 March 2027, Monday'
+tap id=com.dragony.aracbakim:id/arac_dlg_ok -1 at 221 504
+tap id=com.dragony.aracbakim:id/arac_veh_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_km -1 at 103 245
+tap id=com.dragony.aracbakim:id/arac_dlg_number -1 at 141 215
+typed into arac_dlg_number -> '125000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_ok -1 at 221 453
+km now: '125,000 km'
+tap id=com.dragony.aracbakim:id/arac_main_quick_fuel -1 at 52 367
+tap id=com.dragony.aracbakim:id/arac_rec_km -1 at 207 349
+typed into arac_rec_km -> '125400'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_liters -1 at 178 439
+typed into arac_rec_liters -> '40'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_price -1 at 186 392
+typed into arac_rec_price -> '42.5'
+keyboard hidden
+total auto: '1700'
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_fuel -1 at 52 367
+tap id=com.dragony.aracbakim:id/arac_rec_km -1 at 207 349
+typed into arac_rec_km -> '125950'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_liters -1 at 178 439
+typed into arac_rec_liters -> '38'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_total -1 at 175 449
+typed into arac_rec_total -> '1700'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_service -1 at 124 367
+tap has=Oil change  at 85 445
+tap id=com.dragony.aracbakim:id/arac_rec_cost -1 at 174 240
+typed into arac_rec_cost -> '2500'
+keyboard hidden
+update item switch: 1
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_expense -1 at 196 367
+tap has=Car wash  at 81 491
+tap id=com.dragony.aracbakim:id/arac_rec_cost -1 at 174 374
+typed into arac_rec_cost -> '150'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_note -1 at 160 498
+typed into arac_rec_note -> 'Kopuklu'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_add_item -1 at 160 495
+tap has=Periodic service  at 160 364
+tap id=com.dragony.aracbakim:id/arac_item_title -1 at 160 76
+typed into arac_item_title -> 'Buyuk'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_due_km -1 at 189 206
+typed into arac_item_due_km -> '140000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_item_title -1 at 156 148
+tap id=com.dragony.aracbakim:id/arac_item_mark_done -1 at 160 347
+tap id=com.dragony.aracbakim:id/arac_item_done_cost -1 at 174 393
+typed into arac_item_done_cost -> '3000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_done_save -1 at 222 523
+tap id=com.dragony.aracbakim:id/arac_main_tabs 1 at 160 439
+tap id=com.dragony.aracbakim:id/arac_main_tabs 2 at 253 439
+tap id=com.dragony.aracbakim:id/arac_main_tabs 0 at 66 439
+tap id=com.dragony.aracbakim:id/arac_main_edit_vehicle -1 at 261 144
+tap id=com.dragony.aracbakim:id/arac_main_fab -1 at 267 585
+Starting: Intent { cmp=com.dragony.aracbakim/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.aracbakim/.ui.SettingsActivity
+TotalTime: 319
+WaitTime: 344
+Complete
+tap text=Reminder time  at 145 211
+tap id=com.dragony.aracbakim:id/arac_set_time_hour -1 at 105 422
+typed into arac_set_time_hour -> '7'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_set_time_save -1 at 218 497
+reminder row: 07:00
+Success
+Starting: Intent { cmp=com.dragony.aracbakim/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aracbakim/.ui.MainActivity
+TotalTime: 1187
+WaitTime: 1190
+Complete
+tap id=com.dragony.aracbakim:id/arac_main_add_vehicle -1 at 160 406
+tap id=com.dragony.aracbakim:id/arac_veh_name -1 at 160 239
+typed into arac_veh_name -> 'Aile'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_plate -1 at 160 330
+typed into arac_veh_plate -> '34ABC123'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_model -1 at 160 378
+typed into arac_veh_model -> 'Corolla'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_year -1 at 160 257
+typed into arac_veh_year -> '2019'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_km -1 at 144 215
+typed into arac_veh_km -> '124580'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_veh_sw_traffic -1 at 260 264
+tap id=com.dragony.aracbakim:id/arac_dlg_day -1 at 74 233
+typed into arac_dlg_day -> '15'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_month -1 at 144 241
+typed into arac_dlg_month -> '03'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_year -1 at 230 241
+typed into arac_dlg_year -> '2027'
+keyboard hidden
+date words: '15 Mart 2027, Pazartesi'
+tap id=com.dragony.aracbakim:id/arac_dlg_ok -1 at 221 493
+tap id=com.dragony.aracbakim:id/arac_veh_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_km -1 at 103 245
+tap id=com.dragony.aracbakim:id/arac_dlg_number -1 at 141 215
+typed into arac_dlg_number -> '125000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_dlg_ok -1 at 221 453
+km now: '125.000 km'
+tap id=com.dragony.aracbakim:id/arac_main_quick_fuel -1 at 52 367
+tap id=com.dragony.aracbakim:id/arac_rec_km -1 at 207 349
+typed into arac_rec_km -> '125400'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_liters -1 at 174 439
+typed into arac_rec_liters -> '40'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_price -1 at 188 392
+typed into arac_rec_price -> '42.5'
+keyboard hidden
+total auto: '1700'
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_fuel -1 at 52 367
+tap id=com.dragony.aracbakim:id/arac_rec_km -1 at 207 349
+typed into arac_rec_km -> '125950'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_liters -1 at 174 439
+typed into arac_rec_liters -> '38'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_total -1 at 185 449
+typed into arac_rec_total -> '1700'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_service -1 at 124 367
+tap has=Yağ değişimi  at 93 445
+tap id=com.dragony.aracbakim:id/arac_rec_cost -1 at 176 258
+typed into arac_rec_cost -> '2500'
+keyboard hidden
+update item switch: 1
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_quick_expense -1 at 196 367
+tap has=Yıkama  at 74 491
+tap id=com.dragony.aracbakim:id/arac_rec_cost -1 at 176 374
+typed into arac_rec_cost -> '150'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_note -1 at 160 498
+typed into arac_rec_note -> 'Kopuklu'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_rec_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_add_item -1 at 160 495
+tap has=Periyodik bakım  at 160 345
+tap id=com.dragony.aracbakim:id/arac_item_title -1 at 160 115
+typed into arac_item_title -> 'Buyuk'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_due_km -1 at 189 263
+typed into arac_item_due_km -> '140000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_save -1 at 160 601
+tap id=com.dragony.aracbakim:id/arac_main_item_title -1 at 156 148
+tap id=com.dragony.aracbakim:id/arac_item_mark_done -1 at 160 347
+tap id=com.dragony.aracbakim:id/arac_item_done_cost -1 at 176 393
+typed into arac_item_done_cost -> '3000'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_item_done_save -1 at 222 523
+tap id=com.dragony.aracbakim:id/arac_main_tabs 1 at 160 439
+tap id=com.dragony.aracbakim:id/arac_main_tabs 2 at 253 439
+tap id=com.dragony.aracbakim:id/arac_main_tabs 0 at 66 439
+tap id=com.dragony.aracbakim:id/arac_main_edit_vehicle -1 at 261 144
+tap id=com.dragony.aracbakim:id/arac_main_fab -1 at 267 585
+Starting: Intent { cmp=com.dragony.aracbakim/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.aracbakim/.ui.SettingsActivity
+TotalTime: 321
+WaitTime: 327
+Complete
+tap text=Hatırlatma saati  at 145 210
+tap id=com.dragony.aracbakim:id/arac_set_time_hour -1 at 105 422
+typed into arac_set_time_hour -> '7'
+keyboard hidden
+tap id=com.dragony.aracbakim:id/arac_set_time_save -1 at 218 497
+reminder row: 07:00
+Starting: Intent { cmp=com.dragony.aracbakim/.ui.SettingsActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aracbakim/.ui.SettingsActivity
+TotalTime: 1439
+WaitTime: 1441
+Complete
+tap text=Deneme bildirimi gönder  at 165 410
